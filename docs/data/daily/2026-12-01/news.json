@@ -1,0 +1,2573 @@
+{
+  "generated_at": "2026-12-01T06:38:28+00:00",
+  "date": "2026-12-01",
+  "market": {
+    "indices": [
+      {
+        "symbol": "^TWII",
+        "name": "台灣加權指數",
+        "group": "大盤",
+        "price": 41540.04,
+        "previous_close": 38195.43,
+        "change": 3344.6100000000006,
+        "change_percent": 8.756571139531616,
+        "currency": "TWD",
+        "market_state": "",
+        "updated_at": 1796103195,
+        "plain_read": "台灣加權指數明顯上漲，代表市場今天對相關題材或資金面較樂觀。"
+      }
+    ],
+    "stocks": [
+      {
+        "symbol": "2330.TW",
+        "name": "台積電",
+        "group": "晶圓代工",
+        "price": 2280.0,
+        "previous_close": 2150.0,
+        "change": 130.0,
+        "change_percent": 6.046511627906977,
+        "currency": "TWD",
+        "market_state": "",
+        "updated_at": 1796103002,
+        "plain_read": "台積電明顯上漲，代表市場今天對相關題材或資金面較樂觀。"
+      },
+      {
+        "symbol": "2317.TW",
+        "name": "鴻海",
+        "group": "AI 伺服器 / 組裝",
+        "price": 226.5,
+        "previous_close": 206.5,
+        "change": 20.0,
+        "change_percent": 9.685230024213075,
+        "currency": "TWD",
+        "market_state": "",
+        "updated_at": 1796103005,
+        "plain_read": "鴻海明顯上漲，代表市場今天對相關題材或資金面較樂觀。"
+      },
+      {
+        "symbol": "2382.TW",
+        "name": "廣達",
+        "group": "AI 伺服器 ODM",
+        "price": 276.5,
+        "previous_close": 261.0,
+        "change": 15.5,
+        "change_percent": 5.938697318007663,
+        "currency": "TWD",
+        "market_state": "",
+        "updated_at": 1796103017,
+        "plain_read": "廣達明顯上漲，代表市場今天對相關題材或資金面較樂觀。"
+      },
+      {
+        "symbol": "6669.TW",
+        "name": "緯穎",
+        "group": "AI 伺服器 ODM",
+        "price": 1660.0,
+        "previous_close": 1430.0,
+        "change": 230.0,
+        "change_percent": 16.083916083916083,
+        "currency": "TWD",
+        "market_state": "",
+        "updated_at": 1796103006,
+        "plain_read": "緯穎明顯上漲，代表市場今天對相關題材或資金面較樂觀。"
+      },
+      {
+        "symbol": "3231.TW",
+        "name": "緯創",
+        "group": "AI 伺服器 ODM",
+        "price": 167.0,
+        "previous_close": 152.0,
+        "change": 15.0,
+        "change_percent": 9.868421052631579,
+        "currency": "TWD",
+        "market_state": "",
+        "updated_at": 1796103008,
+        "plain_read": "緯創明顯上漲，代表市場今天對相關題材或資金面較樂觀。"
+      },
+      {
+        "symbol": "2454.TW",
+        "name": "聯發科",
+        "group": "IC 設計",
+        "price": 4160.0,
+        "previous_close": 3645.0,
+        "change": 515.0,
+        "change_percent": 14.12894375857339,
+        "currency": "TWD",
+        "market_state": "",
+        "updated_at": 1796103003,
+        "plain_read": "聯發科明顯上漲，代表市場今天對相關題材或資金面較樂觀。"
+      },
+      {
+        "symbol": "3711.TW",
+        "name": "日月光投控",
+        "group": "封裝測試",
+        "price": 571.0,
+        "previous_close": 488.0,
+        "change": 83.0,
+        "change_percent": 17.008196721311474,
+        "currency": "TWD",
+        "market_state": "",
+        "updated_at": 1796103005,
+        "plain_read": "日月光投控明顯上漲，代表市場今天對相關題材或資金面較樂觀。"
+      },
+      {
+        "symbol": "3037.TW",
+        "name": "欣興",
+        "group": "載板 / PCB",
+        "price": 781.0,
+        "previous_close": 585.0,
+        "change": 196.0,
+        "change_percent": 33.5042735042735,
+        "currency": "TWD",
+        "market_state": "",
+        "updated_at": 1796103009,
+        "plain_read": "欣興明顯上漲，代表市場今天對相關題材或資金面較樂觀。"
+      },
+      {
+        "symbol": "8046.TW",
+        "name": "南電",
+        "group": "載板 / PCB",
+        "price": 792.0,
+        "previous_close": 665.0,
+        "change": 127.0,
+        "change_percent": 19.097744360902254,
+        "currency": "TWD",
+        "market_state": "",
+        "updated_at": 1796103003,
+        "plain_read": "南電明顯上漲，代表市場今天對相關題材或資金面較樂觀。"
+      },
+      {
+        "symbol": "3443.TW",
+        "name": "創意",
+        "group": "ASIC / 設計服務",
+        "price": 6150.0,
+        "previous_close": 5070.0,
+        "change": 1080.0,
+        "change_percent": 21.301775147928996,
+        "currency": "TWD",
+        "market_state": "",
+        "updated_at": 1796103008,
+        "plain_read": "創意明顯上漲，代表市場今天對相關題材或資金面較樂觀。"
+      },
+      {
+        "symbol": "3653.TW",
+        "name": "健策",
+        "group": "散熱 / 機構件",
+        "price": 5305.0,
+        "previous_close": 4170.0,
+        "change": 1135.0,
+        "change_percent": 27.218225419664265,
+        "currency": "TWD",
+        "market_state": "",
+        "updated_at": 1796103014,
+        "plain_read": "健策明顯上漲，代表市場今天對相關題材或資金面較樂觀。"
+      },
+      {
+        "symbol": "2308.TW",
+        "name": "台達電",
+        "group": "電源 / 資料中心",
+        "price": 1165.0,
+        "previous_close": 1055.0,
+        "change": 110.0,
+        "change_percent": 10.42654028436019,
+        "currency": "TWD",
+        "market_state": "",
+        "updated_at": 1796103005,
+        "plain_read": "台達電明顯上漲，代表市場今天對相關題材或資金面較樂觀。"
+      }
+    ],
+    "news": [
+      {
+        "title": "台股2天狂飆2000點、盤中閃現42K！葉育碩揭「驚人數據」 外資11萬口空單還沒退",
+        "source": "Yahoo 股市 - 台股動態",
+        "url": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A12%E5%A4%A9%E7%8B%82%E9%A3%862000%E9%BB%9E-%E7%9B%A4%E4%B8%AD%E9%96%83%E7%8F%BE42k-%E8%91%89%E8%82%B2%E7%A2%A9%E6%8F%AD-%E9%A9%9A%E4%BA%BA%E6%95%B8%E6%93%9A-%E5%A4%96%E8%B3%8711%E8%90%AC%E5%8F%A3%E7%A9%BA%E5%96%AE%E9%82%84%E6%B2%92%E9%80%80-062500712.html",
+        "published": "Tue, 01 Dec 2026 06:25:00 GMT",
+        "summary": "[FTNN新聞網]記者陳雅婷／綜合報導台股今（1）日強勢反彈出現拉回，加權指數開盤報41,118.57點，盤中最高衝上42,291.20點，終場收41,540.04點，上漲420.49點..."
+      },
+      {
+        "title": "研調估2027半導體產值破2兆美元 台積電市占衝71.3%",
+        "source": "Yahoo 股市 - 台股動態",
+        "url": "https://tw.news.yahoo.com/%E7%A0%94%E8%AA%BF%E4%BC%B02027%E5%8D%8A%E5%B0%8E%E9%AB%94%E7%94%A2%E5%80%BC%E7%A0%B42%E5%85%86%E7%BE%8E%E5%85%83-%E5%8F%B0%E7%A9%8D%E9%9B%BB%E5%B8%82%E5%8D%A0%E8%A1%9D71-3-062127879.html",
+        "published": "Tue, 01 Dec 2026 06:21:27 GMT",
+        "summary": "（中央社記者張建中、潘智義台北1日電）研調機構DIGITIMES預期，2027年記憶體產值可望突破1兆美元大關，將達到1.29兆美元規模，並推升全球半導體總產值突破2兆美元關卡，達到2.1兆美元，成長"
+      },
+      {
+        "title": "【台股盤後】上漲420點連4紅 PCB、光通訊等族群跌深反彈",
+        "source": "Yahoo 股市 - 台股動態",
+        "url": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A1%E7%9B%A4%E5%BE%8C-%E4%B8%8A%E6%BC%B2420%E9%BB%9E%E9%80%A34%E7%B4%85-pcb-%E5%85%89%E9%80%9A%E8%A8%8A%E7%AD%89%E6%97%8F%E7%BE%A4%E8%B7%8C%E6%B7%B1%E5%8F%8D%E5%BD%88-061348556.html",
+        "published": "Tue, 01 Dec 2026 06:13:48 GMT",
+        "summary": "（中央社記者曾仁凱台北2026年12月1日電）AI市場信心重振，台股今天延續反彈走勢，盤中最多上漲1171.65點，收復42000點大關，尾盤台積電(2330)股價壓回，大盤漲幅跟著收斂，終場集中市場"
+      },
+      {
+        "title": "台股上漲420點連4紅 PCB、光通訊等族群跌深反彈",
+        "source": "Yahoo 股市 - 台股動態",
+        "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E4%B8%8A%E6%BC%B2420%E9%BB%9E%E9%80%A34%E7%B4%85-pcb-%E5%85%89%E9%80%9A%E8%A8%8A%E7%AD%89%E6%97%8F%E7%BE%A4%E8%B7%8C%E6%B7%B1%E5%8F%8D%E5%BD%88-061315259.html",
+        "published": "Tue, 01 Dec 2026 06:13:15 GMT",
+        "summary": "（中央社記者曾仁凱台北1日電）AI市場信心重振，台股今天延續反彈走勢，盤中最多上漲1171.65點，收復42000點大關，尾盤台積電股價壓回，大盤漲幅跟著收斂，終場集中市場指數上漲420.49點或1."
+      },
+      {
+        "title": "12月台股期指漲292點",
+        "source": "Yahoo 股市 - 台股動態",
+        "url": "https://tw.news.yahoo.com/12%E6%9C%88%E5%8F%B0%E8%82%A1%E6%9C%9F%E6%8C%87%E6%BC%B2292%E9%BB%9E-060606130.html",
+        "published": "Tue, 01 Dec 2026 06:06:06 GMT",
+        "summary": "（中央社台北1日電）台北股市今天終場漲420.49點，收41540.04點。12月台指期以41542點作收，上漲292點，與現貨相較，正價差1.96點。"
+      },
+      {
+        "title": "【台股期指】12月台股期指漲292點",
+        "source": "Yahoo 股市 - 台股動態",
+        "url": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A1%E6%9C%9F%E6%8C%87-12%E6%9C%88%E5%8F%B0%E8%82%A1%E6%9C%9F%E6%8C%87%E6%BC%B2292%E9%BB%9E-060531737.html",
+        "published": "Tue, 01 Dec 2026 06:05:31 GMT",
+        "summary": "（中央社台北2026年12月1日電）台北股市今天終場漲420.49點，收41540.04點。12月台指期以41542點作收，上漲292點，與現貨相較，正價差1.96點。台灣期貨交易所為近2個月指數期貨"
+      },
+      {
+        "title": "最後一隻白老鼠？ 26萬散戶昨FOMO進場淪住套房 分析師：健康換手",
+        "source": "Yahoo 股市 - 研究報導",
+        "url": "https://tw.stock.yahoo.com/news/%E6%9C%80%E5%BE%8C%E4%B8%80%E9%9A%BB%E7%99%BD%E8%80%81%E9%BC%A0%EF%BC%9F-26%E8%90%AC%E6%95%A3%E6%88%B6%E6%98%A8fomo%E9%80%B2%E5%A0%B4%E6%B7%AA%E4%BD%8F%E5%A5%97%E6%88%BF-%E5%88%86%E6%9E%90%E5%B8%AB%EF%BC%9A%E5%81%A5%E5%BA%B7%E6%8F%9B%E6%89%8B-021046535.html",
+        "published": "Thu, 26 Feb 2026 02:10:46 GMT",
+        "summary": "最後一隻白老鼠？台股昨天破35521點新高紀錄，據台灣證交所資料顯示，有26萬人FOMO（錯失恐懼症）追高進場，押寶輝達Nvidia黃仁勳再開金口釋利多，不過輝達財報儘管亮眼，盤後股價先漲後跌，拖累台"
+      },
+      {
+        "title": "台積電尾盤爆172億元賣單！急殺10元無緣2300元關卡 分析師：外資逢高先落跑",
+        "source": "Yahoo 股市 - 研究報導",
+        "url": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E7%A9%8D%E9%9B%BB%E5%B0%BE%E7%9B%A4%E7%88%86172%E5%84%84%E5%85%83%E8%B3%A3%E5%96%AE%EF%BC%81%E6%80%A5%E6%AE%BA10%E5%85%83%E7%84%A1%E7%B7%A32300%E5%85%83%E9%97%9C%E5%8D%A1-%E5%88%86%E6%9E%90%E5%B8%AB%EF%BC%9A%E5%A4%96%E8%B3%87%E9%80%A2%E9%AB%98%E5%85%88%E8%90%BD%E8%B7%91-055023031.html",
+        "published": "Tue, 01 Dec 2026 05:50:23 GMT",
+        "summary": "受市場觀望輝達執行長黃仁勳赴美國國會出席聽證會影響，台積電（2330）今（1）日最後一盤更爆出7,568張賣單、成交金額約172億元急殺10元，收在2,280元平盤價，無緣站穩2,300元關卡。法人分"
+      },
+      {
+        "title": "光電股6檔亮紅燈！玉晶光攻漲停 大立光一度漲逾7% 分析師：選股回歸基本面",
+        "source": "Yahoo 股市 - 研究報導",
+        "url": "https://tw.stock.yahoo.com/news/%E5%85%89%E9%9B%BB%E8%82%A16%E6%AA%94%E4%BA%AE%E7%B4%85%E7%87%88%EF%BC%81%E7%8E%89%E6%99%B6%E5%85%89%E6%94%BB%E6%BC%B2%E5%81%9C-%E5%A4%A7%E7%AB%8B%E5%85%89%E4%B8%80%E5%BA%A6%E6%BC%B2%E9%80%BE7-%E5%88%86%E6%9E%90%E5%B8%AB%EF%BC%9A%E9%81%B8%E8%82%A1%E5%9B%9E%E6%AD%B8%E5%9F%BA%E6%9C%AC%E9%9D%A2-034723315.html",
+        "published": "Tue, 01 Dec 2026 03:46:21 GMT",
+        "summary": "台股今（1）日延續反彈氣勢，光電族群買盤回籠，盤中已有6檔個股亮燈漲停，其中玉晶光（3406）攻上855元漲停價，光學龍頭大立光（3008）也一度漲逾7%。啟發投顧分析師郭憲政表示，近期融資大幅減少，"
+      },
+      {
+        "title": "【Hot台股】SpaceX百萬衛星助攻華通連4燈！網驚「再一根漲停就一倍了」 分析師喊：抱緊",
+        "source": "Yahoo 股市 - 研究報導",
+        "url": "https://tw.stock.yahoo.com/news/%E3%80%90hot%E5%8F%B0%E8%82%A1%E3%80%91spacex%E7%99%BE%E8%90%AC%E8%A1%9B%E6%98%9F%E5%8A%A9%E6%94%BB%E8%8F%AF%E9%80%9A%E9%80%A34%E7%87%88%EF%BC%81%E7%B6%B2%E9%A9%9A%E3%80%8C%E5%86%8D%E4%B8%80%E6%A0%B9%E6%BC%B2%E5%81%9C%E5%B0%B1%E4%B8%80%E5%80%8D%E4%BA%86%E3%80%8D-%E5%88%86%E6%9E%90%E5%B8%AB%E5%96%8A%EF%BC%9A%E6%8A%B1%E7%B7%8A-032839975.html",
+        "published": "Tue, 01 Dec 2026 03:28:39 GMT",
+        "summary": "「再一根漲停，華通就漲一倍了這波玩真的？」「華通又燈燈燈」「華通加油ㄚㄚㄚ~」「華通啟碁漲停!!!」"
+      },
+      {
+        "title": "【Yahoo早盤】12月開紅門！台股續漲逾800點劍指4萬2 分析師丁彥鈞：別急著追高",
+        "source": "Yahoo 股市 - 研究報導",
+        "url": "https://tw.stock.yahoo.com/news/%E3%80%90yahoo%E6%97%A9%E7%9B%A4%E3%80%9112%E6%9C%88%E9%96%8B%E7%B4%85%E9%96%80%EF%BC%81%E5%8F%B0%E8%82%A1%E7%BA%8C%E6%BC%B2%E9%80%BE800%E9%BB%9E%E5%8A%8D%E6%8C%874%E8%90%AC2-%E5%88%86%E6%9E%90%E5%B8%AB%E4%B8%81%E5%BD%A5%E9%88%9E%EF%BC%9A%E5%88%A5%E6%80%A5%E8%91%97%E8%BF%BD%E9%AB%98-015807049.html",
+        "published": "Tue, 01 Dec 2026 01:40:05 GMT",
+        "summary": "12月開紅門！台股今（1）日延續昨日漲勢，早盤最高上漲830點，來到41,949點。啟發投顧分析師丁彥鈞表示，隨著融資水位下降、外資回頭買超，台股目前已止跌回穩，但尚未重返多頭格局，預期今日將維持震盪"
+      },
+      {
+        "title": "不怕黃仁勳聽證會亂流？台積電力守平盤價2280元 分析師看好上攻2370元",
+        "source": "Yahoo 股市 - 研究報導",
+        "url": "https://tw.stock.yahoo.com/news/%E4%B8%8D%E6%80%95%E9%BB%83%E4%BB%81%E5%8B%B3%E8%81%BD%E8%AD%89%E6%9C%83%E4%BA%82%E6%B5%81%EF%BC%9F%E5%8F%B0%E7%A9%8D%E9%9B%BB%E5%8A%9B%E5%AE%88%E5%B9%B3%E7%9B%A4%E5%83%B92280%E5%85%83-%E5%88%86%E6%9E%90%E5%B8%AB%E7%9C%8B%E5%A5%BD%E4%B8%8A%E6%94%BB2370%E5%85%83-012451386.html",
+        "published": "Tue, 01 Dec 2026 01:24:51 GMT",
+        "summary": "受輝達執行長黃仁勳12月1日將出席美國國會聽證會，針對疑似緋聞對象黃樂涉嫌向中國大陸轉移AI晶片一事作證影響，市場觀望氣氛轉濃。台積電（2330）今（1）日早盤走勢震盪，一度跌10元至2,270元，隨"
+      }
+    ],
+    "summary": {
+      "tracked": 12,
+      "gainers": 12,
+      "losers": 0,
+      "plain_read": "追蹤的半導體供應鏈多數上漲，市場對族群短線風險偏好較高。"
+    },
+    "errors": []
+  },
+  "items": [
+    {
+      "id": "87ad64adbe81444c4c33",
+      "title": "Google Reportedly Picks Intel’s EMIB-T Packaging for Its 9th-Gen TPU. Good News for Intel’s Foundry - Yahoo Finance",
+      "title_zh": "國際觀察：Google、Intel的晶片設計相關動態",
+      "source": "Intel Foundry / AI Chips - Google News",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTFF3bURQTWtVMkYzTmhKMk9RR0VIQ29MeDNrdTJPdGNPMkEzYjU0a3Mwb3F3c3NZVHc2eUtHOHNYRktmME90aTFrdDVManBFNXR5X3hRTVdDZTVYLWVSMHRSdW8zckhvQXRlNTB6UTNQZ05LNlRBaDZNN0RmYS04M1JmMGlnUjVMMk5xU2ZuYmRfal9RVXJfWEZKTQ?oc=5",
+      "published": "Mon, 30 Nov 2026 11:07:55 GMT",
+      "region": "international",
+      "segments": [
+        "晶片設計",
+        "晶圓代工 / 製程",
+        "先進封裝 / 測試"
+      ],
+      "companies": [
+        "Google",
+        "Intel"
+      ],
+      "importance": 5,
+      "summary_zh": "Google Reportedly Picks Intel’s EMIB-T Packaging for Its 9th-Gen TPU. Good News for Intel’s Foundry Yahoo Finance",
+      "investment_takeaway": "投資觀察重點在 CoWoS/先進封裝產能、載板與測試稼動率，這通常是 AI 加速器供給瓶頸。"
+    },
+    {
+      "id": "591a2ce9cb2e75bc48ac",
+      "title": "Govern AI agents on GKE: a deep dive into Gemini platform agent governance",
+      "title_zh": "國際觀察：Google、Meta的CSP / 雲端需求相關動態",
+      "source": "Google Cloud Blog",
+      "url": "https://cloud.google.com/blog/products/networking/govern-ai-agents-for-gke-with-agent-gateway/",
+      "published": "Mon, 30 Nov 2026 17:00:00 +0000",
+      "region": "international",
+      "segments": [
+        "CSP / 雲端需求",
+        "晶圓代工 / 製程",
+        "先進封裝 / 測試",
+        "AI 伺服器 / 資料中心供應鏈",
+        "政策 / 地緣政治"
+      ],
+      "companies": [
+        "Google",
+        "Meta",
+        "ASE"
+      ],
+      "importance": 5,
+      "summary_zh": "As organizations move from AI prototypes to running fleets of agents in production, many are choosing Google Kubernetes Engine (GKE) to build and run their own AI agents and Model Context Protocol (MCP) servers. GKE gives AI engineering teams the flexibility t",
+      "investment_takeaway": "投資觀察重點在 CSP CapEx、AI 叢集擴建，以及 GPU/ASIC 需求是否轉成供應鏈訂單。"
+    },
+    {
+      "id": "4366e59fd72301922b2c",
+      "title": "Cloud CISO Perspectives: Security Summit 2026: A CISO's guide to machine-speed defense",
+      "title_zh": "國際觀察：Google、Intel的CSP / 雲端需求相關動態",
+      "source": "Google Cloud Blog",
+      "url": "https://cloud.google.com/blog/products/identity-security/cloud-ciso-perspectives-security-summit-ciso-guide-machine-speed-defense/",
+      "published": "Mon, 30 Nov 2026 16:00:00 +0000",
+      "region": "international",
+      "segments": [
+        "CSP / 雲端需求",
+        "晶片設計",
+        "先進封裝 / 測試",
+        "AI 伺服器 / 資料中心供應鏈",
+        "政策 / 地緣政治"
+      ],
+      "companies": [
+        "Google",
+        "Intel",
+        "ASE"
+      ],
+      "importance": 5,
+      "summary_zh": "Welcome to the second Cloud CISO Perspectives for November 2026. Today, Sandra Joyce highlights CISO guidance from our Security Summit earlier this month. As with all Cloud CISO Perspectives, the contents of this newsletter are posted to the Google Cloud blog ",
+      "investment_takeaway": "投資觀察重點在 CSP CapEx、AI 叢集擴建，以及 GPU/ASIC 需求是否轉成供應鏈訂單。"
+    },
+    {
+      "id": "bb89276a72115fc1f0b3",
+      "title": "Ray-Kubernetes observability: Comprehensive logs, events, and TPU traces for Ray on GKE",
+      "title_zh": "國際觀察：Google、NVIDIA的CSP / 雲端需求相關動態",
+      "source": "Google Cloud Blog",
+      "url": "https://cloud.google.com/blog/products/containers-kubernetes/ray-on-gke-observability-logs-events-and-tpu-traces/",
+      "published": "Mon, 30 Nov 2026 08:00:00 +0000",
+      "region": "international",
+      "segments": [
+        "CSP / 雲端需求",
+        "晶片設計",
+        "晶圓代工 / 製程",
+        "記憶體 / HBM",
+        "先進封裝 / 測試",
+        "AI 伺服器 / 資料中心供應鏈",
+        "政策 / 地緣政治"
+      ],
+      "companies": [
+        "Google",
+        "NVIDIA",
+        "ASE"
+      ],
+      "importance": 5,
+      "summary_zh": "When a distributed Ray job fails, the first question is rarely \"what happened?\" It's \"which layer did it happen in?\" A RayActorError in your training script might be a bug in your code, a worker Pod that Kubernetes evicted, or a failing GPU on the node underne",
+      "investment_takeaway": "投資觀察重點在 CSP CapEx、AI 叢集擴建，以及 GPU/ASIC 需求是否轉成供應鏈訂單。"
+    },
+    {
+      "id": "5780cd7f85eecd07dc5b",
+      "title": "Sumitomo Chemical bets on AI chips with JPY50 billion photoresist expansion",
+      "title_zh": "台灣觀察：設備 / 材料、政策 / 地緣政治的設備 / 材料相關動態",
+      "source": "DIGITIMES Asia",
+      "url": "https://www.digitimes.com/news/a20261201PD227/sumitomo-chemical-photoresist-chips-materials-capacity.html",
+      "published": "Tue, 1 Dec 2026 05:55:22 GMT",
+      "region": "taiwan",
+      "segments": [
+        "設備 / 材料",
+        "政策 / 地緣政治"
+      ],
+      "companies": [],
+      "importance": 5,
+      "summary_zh": "Sumitomo Chemical announced on November 30 that it will invest more than JPY50 billion (about US$313 million) over the next three years to expand semiconductor photoresist equipment and capacity as demand for AI chips accelerates. The company also plans to str",
+      "investment_takeaway": "投資觀察重點在出口管制、補貼與區域產能配置，可能影響長期供應鏈重組。"
+    },
+    {
+      "id": "e9535a788b1e63616e37",
+      "title": "AWS re:Invent 2026: Altman joins keynote as Trainium chips take centre stage",
+      "title_zh": "台灣觀察：CSP / 雲端需求、晶片設計的CSP / 雲端需求相關動態",
+      "source": "DIGITIMES Asia",
+      "url": "https://www.digitimes.com/news/a20261201PD218/aws-chips-sam-altman-cloud-computing-2026.html",
+      "published": "Tue, 1 Dec 2026 04:41:54 GMT",
+      "region": "taiwan",
+      "segments": [
+        "CSP / 雲端需求",
+        "晶片設計",
+        "政策 / 地緣政治"
+      ],
+      "companies": [],
+      "importance": 5,
+      "summary_zh": "AWS, the cloud computing leader, opens its 15th annual re:Invent conference in Las Vegas on November 30, US Pacific time. Where the 2025 event focused on concepts and early adoption, this year's theme, agentic AI, is about how enterprises put AI agents to work",
+      "investment_takeaway": "投資觀察重點在 CSP CapEx、AI 叢集擴建，以及 GPU/ASIC 需求是否轉成供應鏈訂單。"
+    },
+    {
+      "id": "3b05475a0d10446e751e",
+      "title": "Samsung's average HBM price could jump 150% in 2027",
+      "title_zh": "台灣觀察：Samsung的記憶體 / HBM相關動態",
+      "source": "DIGITIMES Asia",
+      "url": "https://www.digitimes.com/news/a20261201VL212/samsung-hbm-hbm4-price-2027.html",
+      "published": "Tue, 1 Dec 2026 04:37:32 GMT",
+      "region": "taiwan",
+      "segments": [
+        "記憶體 / HBM",
+        "政策 / 地緣政治"
+      ],
+      "companies": [
+        "Samsung"
+      ],
+      "importance": 5,
+      "summary_zh": "Samsung Electronics has completed pricing negotiations for its 2027 HBM4 supply, South Korea's KB Securities said on December 1, reiterating its forecast that the company's average selling price (ASP) for high-bandwidth memory (HBM) will rise about 150% year-o",
+      "investment_takeaway": "投資觀察重點在 HBM 價格、良率、客戶認證與供應合約年限。"
+    },
+    {
+      "id": "f34a35d1bf250b01a5e9",
+      "title": "Chitose builds semiconductor hub around Rapidus, woos Taiwan's supply chain",
+      "title_zh": "台灣觀察：晶圓代工 / 製程、先進封裝 / 測試的晶圓代工 / 製程相關動態",
+      "source": "DIGITIMES Asia",
+      "url": "https://www.digitimes.com/news/a20261201PD212/rapidus-investment-development-taiwan-supply-chain-industrial.html",
+      "published": "Tue, 1 Dec 2026 04:26:38 GMT",
+      "region": "taiwan",
+      "segments": [
+        "晶圓代工 / 製程",
+        "先進封裝 / 測試",
+        "政策 / 地緣政治"
+      ],
+      "companies": [],
+      "importance": 5,
+      "summary_zh": "Japan's Chitose, Hokkaido, is accelerating development of a semiconductor industry cluster centered on Rapidus and is seeking investment from Taiwan's supply chain. As the semiconductor industry advances toward 2nm process technology and advanced packaging, th",
+      "investment_takeaway": "投資觀察重點在 CoWoS/先進封裝產能、載板與測試稼動率，這通常是 AI 加速器供給瓶頸。"
+    },
+    {
+      "id": "783523445429a550170d",
+      "title": "Samsung's DRAM spending to nearly triple as output gains lag",
+      "title_zh": "台灣觀察：Samsung、ASE的晶片設計相關動態",
+      "source": "DIGITIMES Asia",
+      "url": "https://www.digitimes.com/news/a20261201VL211/dram-samsung-2027-2026-capex.html",
+      "published": "Tue, 1 Dec 2026 04:12:44 GMT",
+      "region": "taiwan",
+      "segments": [
+        "晶片設計",
+        "記憶體 / HBM",
+        "先進封裝 / 測試",
+        "政策 / 地緣政治"
+      ],
+      "companies": [
+        "Samsung",
+        "ASE"
+      ],
+      "importance": 5,
+      "summary_zh": "Samsung Electronics' DRAM capital spending is projected to nearly triple to US$106 billion in 2025–2027 from US$37 billion in 2020–2022, while additional output is expected to increase by just 48%, according to industry estimates cited by South Korea's ChosunB",
+      "investment_takeaway": "投資觀察重點在 CoWoS/先進封裝產能、載板與測試稼動率，這通常是 AI 加速器供給瓶頸。"
+    },
+    {
+      "id": "eacb3f9a84c32cf14738",
+      "title": "GPU server sellers cut prices as supply outpaces demand in parts of the market",
+      "title_zh": "台灣觀察：OpenAI的CSP / 雲端需求相關動態",
+      "source": "DIGITIMES Asia",
+      "url": "https://www.digitimes.com/news/a20261201VL209/ai-server-capacity-gpu-demand-nvidia.html",
+      "published": "Tue, 1 Dec 2026 04:10:32 GMT",
+      "region": "taiwan",
+      "segments": [
+        "CSP / 雲端需求",
+        "晶片設計",
+        "AI 伺服器 / 資料中心供應鏈"
+      ],
+      "companies": [
+        "OpenAI"
+      ],
+      "importance": 5,
+      "summary_zh": "Sellers of GPU-powered servers are offering faster delivery and lower prices as supply has begun to exceed demand in parts of the market, according to The Information. The shift is emerging even as OpenAI President Greg Brockman said on November 18, 2026, that",
+      "investment_takeaway": "投資觀察重點在 CSP CapEx、AI 叢集擴建，以及 GPU/ASIC 需求是否轉成供應鏈訂單。"
+    },
+    {
+      "id": "bb42309312c3069ef064",
+      "title": "Bigger chips, bigger bets: Ibiden's JPY2 trillion ambition raises the stakes in Asia's AI substrate race",
+      "title_zh": "台灣觀察：晶圓代工 / 製程、記憶體 / HBM的晶圓代工 / 製程相關動態",
+      "source": "DIGITIMES Asia",
+      "url": "https://www.digitimes.com/news/a20261130VL212/substrate-manufacturing-ibiden-asia-chips.html",
+      "published": "Tue, 1 Dec 2026 03:19:26 GMT",
+      "region": "taiwan",
+      "segments": [
+        "晶圓代工 / 製程",
+        "記憶體 / HBM",
+        "先進封裝 / 測試",
+        "政策 / 地緣政治"
+      ],
+      "companies": [],
+      "importance": 5,
+      "summary_zh": "The race toward leading-edge semiconductor manufacturing has long been centered on advanced wafer fabrication, high-bandwidth memory (HBM), and advanced packaging — technologies the industry has traditionally regarded as among the most sophisticated.",
+      "investment_takeaway": "投資觀察重點在 CoWoS/先進封裝產能、載板與測試稼動率，這通常是 AI 加速器供給瓶頸。"
+    },
+    {
+      "id": "7096376b97fcbb51748c",
+      "title": "Semtek eyes advanced packaging cleaning boom ahead of December 1 ESB debut",
+      "title_zh": "台灣觀察：先進封裝 / 測試、AI 伺服器 / 資料中心供應鏈的先進封裝 / 測試相關動態",
+      "source": "DIGITIMES Asia",
+      "url": "https://www.digitimes.com/news/a20261130PD232/packaging-revenue-capacity-demand-2026.html",
+      "published": "Tue, 1 Dec 2026 03:05:12 GMT",
+      "region": "taiwan",
+      "segments": [
+        "先進封裝 / 測試",
+        "AI 伺服器 / 資料中心供應鏈",
+        "政策 / 地緣政治"
+      ],
+      "companies": [],
+      "importance": 5,
+      "summary_zh": "With over 20 years of expertise in semiconductor wet-cleaning processes, Semtek has established a proven mass-production track record in advanced packaging flux cleaning and front-opening unified pod (FOUP) cleaning through long-term joint development with lea",
+      "investment_takeaway": "投資觀察重點在 CoWoS/先進封裝產能、載板與測試稼動率，這通常是 AI 加速器供給瓶頸。"
+    },
+    {
+      "id": "77bcd2d4de902b424fe0",
+      "title": "Custom HBM base dies — MediaTek, Marvell, and Broadcom's push to take memory design from Samsung, SK Hynix",
+      "title_zh": "台灣觀察：Broadcom、Marvell的晶片設計相關動態",
+      "source": "DIGITIMES Asia",
+      "url": "https://www.digitimes.com/news/a20261201PD203/mediatek-marvell-broadcom-asic-design.html",
+      "published": "Tue, 1 Dec 2026 02:51:07 GMT",
+      "region": "taiwan",
+      "segments": [
+        "晶片設計",
+        "記憶體 / HBM",
+        "先進封裝 / 測試",
+        "政策 / 地緣政治"
+      ],
+      "companies": [
+        "Broadcom",
+        "Marvell",
+        "Samsung",
+        "SK hynix",
+        "ASE",
+        "MediaTek"
+      ],
+      "importance": 5,
+      "summary_zh": "MediaTek, Marvell, and Broadcom are quietly building up memory technology as they compete for application-specific integrated circuit (ASIC) business. IC design industry sources say customers are now asking for an \"ASIC memory architecture.\"",
+      "investment_takeaway": "投資觀察重點在 CoWoS/先進封裝產能、載板與測試稼動率，這通常是 AI 加速器供給瓶頸。"
+    },
+    {
+      "id": "6b9df2e76bff61cc535b",
+      "title": "Taiwan exports may rise further in 2027 as AI spreads",
+      "title_zh": "台灣觀察：Meta的CSP / 雲端需求相關動態",
+      "source": "DIGITIMES Asia",
+      "url": "https://www.digitimes.com/news/a20261201PD205/taiwan-exports-2027-demand-manufacturing.html",
+      "published": "Tue, 1 Dec 2026 02:34:59 GMT",
+      "region": "taiwan",
+      "segments": [
+        "CSP / 雲端需求",
+        "政策 / 地緣政治"
+      ],
+      "companies": [
+        "Meta"
+      ],
+      "importance": 5,
+      "summary_zh": "Taiwan's manufacturing sector continued to improve in October as AI demand drove investment and raw materials procurement, spreading the benefits of the AI opportunity to plastic and metal products industries. Despite tightening US AI export controls, Taiwan's",
+      "investment_takeaway": "投資觀察重點在 CSP CapEx、AI 叢集擴建，以及 GPU/ASIC 需求是否轉成供應鏈訂單。"
+    },
+    {
+      "id": "2c7c73123358823934c9",
+      "title": "MediaTek reportedly in talks for US$1.4 billion loan as custom AI chip sales ramp up",
+      "title_zh": "台灣觀察：MediaTek的CSP / 雲端需求相關動態",
+      "source": "DIGITIMES Asia",
+      "url": "https://www.digitimes.com/news/a20261201VL200/mediatek-loan-accelerator-nvidia-bloomberg.html",
+      "published": "Tue, 1 Dec 2026 02:11:02 GMT",
+      "region": "taiwan",
+      "segments": [
+        "CSP / 雲端需求",
+        "晶片設計",
+        "政策 / 地緣政治"
+      ],
+      "companies": [
+        "MediaTek"
+      ],
+      "importance": 5,
+      "summary_zh": "MediaTek is in talks with banks for a syndicated loan of about NT$45 billion (US$1.4 billion), Bloomberg reported on November 30, as the Taiwanese chip designer begins to scale up shipments of its first custom AI accelerator for data centers.",
+      "investment_takeaway": "投資觀察重點在 CSP CapEx、AI 叢集擴建，以及 GPU/ASIC 需求是否轉成供應鏈訂單。"
+    },
+    {
+      "id": "c592f19c770d30ce49bb",
+      "title": "EU unites against US MATCH Act as JPMorgan sees 10% hit to ASML revenue",
+      "title_zh": "台灣觀察：ASML的設備 / 材料相關動態",
+      "source": "DIGITIMES Asia",
+      "url": "https://www.digitimes.com/news/a20261201PD216/asml-eu-revenue-equipment-dutch.html",
+      "published": "Tue, 1 Dec 2026 02:07:38 GMT",
+      "region": "taiwan",
+      "segments": [
+        "設備 / 材料",
+        "政策 / 地緣政治"
+      ],
+      "companies": [
+        "ASML"
+      ],
+      "importance": 5,
+      "summary_zh": "The EU has formally told the US it opposes the Multilateral Alignment of Technology Controls on Hardware Act, or MATCH Act, a bill before the US Congress that would press allies to align their export controls on chipmaking equipment for China with those of the",
+      "investment_takeaway": "投資觀察重點在出口管制、補貼與區域產能配置，可能影響長期供應鏈重組。"
+    },
+    {
+      "id": "80103526ca6920f2d813",
+      "title": "Nvidia expands export compliance, puts new compliance chief under Huang",
+      "title_zh": "台灣觀察：NVIDIA的CSP / 雲端需求相關動態",
+      "source": "DIGITIMES Asia",
+      "url": "https://www.digitimes.com/news/a20261201VL202/nvidia-security-ceo-governance-chips.html",
+      "published": "Tue, 1 Dec 2026 01:47:15 GMT",
+      "region": "taiwan",
+      "segments": [
+        "CSP / 雲端需求",
+        "晶片設計",
+        "AI 伺服器 / 資料中心供應鏈",
+        "政策 / 地緣政治"
+      ],
+      "companies": [
+        "NVIDIA"
+      ],
+      "importance": 5,
+      "summary_zh": "Nvidia's latest attempt to reassure Washington over chip smuggling has raised a new governance question: whether a compliance chief who reports to Jensen Huang can credibly police him. On November 30, the chipmaker announced expanded national security and expo",
+      "investment_takeaway": "投資觀察重點在 CSP CapEx、AI 叢集擴建，以及 GPU/ASIC 需求是否轉成供應鏈訂單。"
+    },
+    {
+      "id": "b9b6ca8ad9421f45ec0d",
+      "title": "Nvidia, four partners to deploy more than 200,000 GPUs in Israel by 2030",
+      "title_zh": "台灣觀察：NVIDIA、ASE的晶片設計相關動態",
+      "source": "DIGITIMES Asia",
+      "url": "https://www.digitimes.com/news/a20261201VL203/nvidia-israel-2030-rubin-infrastructure.html",
+      "published": "Tue, 1 Dec 2026 01:29:21 GMT",
+      "region": "taiwan",
+      "segments": [
+        "晶片設計",
+        "先進封裝 / 測試",
+        "政策 / 地緣政治"
+      ],
+      "companies": [
+        "NVIDIA",
+        "ASE"
+      ],
+      "importance": 5,
+      "summary_zh": "Nvidia said on November 30 that it is working with Crusoe, Highrise AI, Nebius, and SDS AI on an AI infrastructure buildout in Israel that will deploy more than 200,000 Nvidia GPUs across AI factories coming online in phases through 2030. The announcement was ",
+      "investment_takeaway": "投資觀察重點在 CoWoS/先進封裝產能、載板與測試稼動率，這通常是 AI 加速器供給瓶頸。"
+    },
+    {
+      "id": "411a55d7d56a3f365a6f",
+      "title": "Former Powerchip president, Nexchip chairman Alex Wang dies",
+      "title_zh": "台灣觀察：Intel、Samsung的晶片設計相關動態",
+      "source": "DIGITIMES Asia",
+      "url": "https://www.digitimes.com/news/a20261201PD200/chairman-nexchip-2026-ntu-winbond.html",
+      "published": "Tue, 1 Dec 2026 00:31:37 GMT",
+      "region": "taiwan",
+      "segments": [
+        "晶片設計",
+        "記憶體 / HBM",
+        "政策 / 地緣政治"
+      ],
+      "companies": [
+        "Intel",
+        "Samsung"
+      ],
+      "importance": 5,
+      "summary_zh": "Alex Wang, a semiconductor executive and researcher who held leadership roles at Powerchip-related companies, Intel, Samsung Electronics, and other firms, died on November 26, 2026. His career spanned nonvolatile memory, corporate management, and Taiwan's tech",
+      "investment_takeaway": "投資觀察重點在 HBM 價格、良率、客戶認證與供應合約年限。"
+    },
+    {
+      "id": "3ef264a49d2a086c17bd",
+      "title": "Commentary: TSMC's US build-out widens with Texas filing, Terafab talks; testing cost recovery, Taiwan's edge",
+      "title_zh": "台灣觀察：TSMC、ASE的晶圓代工 / 製程相關動態",
+      "source": "DIGITIMES Asia",
+      "url": "https://www.digitimes.com/news/a20261130VL201/tsmc-taiwan-texas-industrial-policy.html",
+      "published": "Mon, 30 Nov 2026 23:41:47 GMT",
+      "region": "taiwan",
+      "segments": [
+        "晶圓代工 / 製程",
+        "先進封裝 / 測試",
+        "政策 / 地緣政治"
+      ],
+      "companies": [
+        "TSMC",
+        "ASE"
+      ],
+      "importance": 5,
+      "summary_zh": "Washington's industrial policy now shapes TSMC's expansion map as much as customer demand does. The foundry's planned US investment has reached US$265 billion, a Texas tax-break filing points to a second US hub, and talks over Elon Musk's Terafab continue, eve",
+      "investment_takeaway": "投資觀察重點在 CoWoS/先進封裝產能、載板與測試稼動率，這通常是 AI 加速器供給瓶頸。"
+    },
+    {
+      "id": "6f65d1a06c2eaa4d809e",
+      "title": "Nvidia's Blackwell discovery in China puts Taiwan's AI server supply chain under scrutiny",
+      "title_zh": "台灣觀察：NVIDIA的晶片設計相關動態",
+      "source": "DIGITIMES Asia",
+      "url": "https://www.digitimes.com/news/a20261130VL202/nvidia-taiwan-ai-server-blackwell-ceo.html",
+      "published": "Mon, 30 Nov 2026 23:41:27 GMT",
+      "region": "taiwan",
+      "segments": [
+        "晶片設計",
+        "記憶體 / HBM",
+        "AI 伺服器 / 資料中心供應鏈",
+        "政策 / 地緣政治"
+      ],
+      "companies": [
+        "NVIDIA"
+      ],
+      "importance": 5,
+      "summary_zh": "The fallout from Nvidia CEO Jensen Huang's affair and dramatic return to the helm of the company has escalated into a political controversy extending well beyond questions of his personal conduct.",
+      "investment_takeaway": "投資觀察重點在 HBM 價格、良率、客戶認證與供應合約年限。"
+    },
+    {
+      "id": "9f89b45745f9b3db1e2d",
+      "title": "In-depth: DeepSeek's talent gap is only half the story. Huawei chips set its real limit",
+      "title_zh": "台灣觀察：Google、OpenAI的CSP / 雲端需求相關動態",
+      "source": "DIGITIMES Asia",
+      "url": "https://www.digitimes.com/news/a20261130VL218/deepseek-talent-huawei-chips-chairman.html",
+      "published": "Mon, 30 Nov 2026 23:41:05 GMT",
+      "region": "taiwan",
+      "segments": [
+        "CSP / 雲端需求",
+        "晶片設計",
+        "政策 / 地緣政治"
+      ],
+      "companies": [
+        "Google",
+        "OpenAI",
+        "Anthropic",
+        "NVIDIA"
+      ],
+      "importance": 5,
+      "summary_zh": "Kai-Fu Lee, chairman of Sinovation Ventures and founder of 01.AI, gave DeepSeek a mixed review in a recent podcast conversation with Nicholas Thompson, CEO of The Atlantic . He praised the Chinese AI lab's engineering, saying it impressed Nvidia enough that Je",
+      "investment_takeaway": "投資觀察重點在 CSP CapEx、AI 叢集擴建，以及 GPU/ASIC 需求是否轉成供應鏈訂單。"
+    },
+    {
+      "id": "4ae3dbf6881130c5885e",
+      "title": "South Korea's memory boom runs through Taiwan",
+      "title_zh": "台灣觀察：Intel的晶片設計相關動態",
+      "source": "DIGITIMES Asia",
+      "url": "https://www.digitimes.com/news/a20261130VL219/taiwan-exports-2026-technology-nvidia.html",
+      "published": "Mon, 30 Nov 2026 23:40:33 GMT",
+      "region": "taiwan",
+      "segments": [
+        "晶片設計",
+        "記憶體 / HBM",
+        "AI 伺服器 / 資料中心供應鏈",
+        "政策 / 地緣政治"
+      ],
+      "companies": [
+        "Intel"
+      ],
+      "importance": 5,
+      "summary_zh": "South Korea's memory chip export boom remains heavily dependent on US technology companies' artificial intelligence (AI) spending, even as more shipments flow through Taiwan's semiconductor and server supply chains, according to a Bank of Korea study.",
+      "investment_takeaway": "投資觀察重點在 HBM 價格、良率、客戶認證與供應合約年限。"
+    },
+    {
+      "id": "9ee5d132a51386208fb8",
+      "title": "Chinese rivals threaten South Korea's memory chip lead",
+      "title_zh": "台灣觀察：Intel的晶片設計相關動態",
+      "source": "DIGITIMES Asia",
+      "url": "https://www.digitimes.com/news/a20261130VL220/memory-chips-market-share-samsung-2027.html",
+      "published": "Mon, 30 Nov 2026 23:40:15 GMT",
+      "region": "taiwan",
+      "segments": [
+        "晶片設計",
+        "記憶體 / HBM",
+        "政策 / 地緣政治"
+      ],
+      "companies": [
+        "Intel"
+      ],
+      "importance": 5,
+      "summary_zh": "South Korea has just one to two years to defend its lead in memory chips as Chinese rivals narrow the technology gap, even as demand for artificial intelligence (AI) drives record earnings at its largest chipmakers.",
+      "investment_takeaway": "投資觀察重點在 HBM 價格、良率、客戶認證與供應合約年限。"
+    },
+    {
+      "id": "159a239d43e1e9e84cfb",
+      "title": "Samsung Electro-Mechanics reportedly holds firms on MLCC prices in Apple talks",
+      "title_zh": "台灣觀察：Samsung的記憶體 / HBM相關動態",
+      "source": "DIGITIMES Asia",
+      "url": "https://www.digitimes.com/news/a20261130PD234/semco-apple-mlcc-component-price.html",
+      "published": "Mon, 30 Nov 2026 23:39:54 GMT",
+      "region": "taiwan",
+      "segments": [
+        "記憶體 / HBM",
+        "AI 伺服器 / 資料中心供應鏈",
+        "政策 / 地緣政治"
+      ],
+      "companies": [
+        "Samsung"
+      ],
+      "importance": 5,
+      "summary_zh": "Samsung Electro-Mechanics (Semco) reportedly rejected a request from Apple to lower the price of multilayer ceramic capacitors (MLCCs), marking a shift in negotiations as AI server demand tightens component supplies. The development was reported recently by Mo",
+      "investment_takeaway": "投資觀察重點在 HBM 價格、良率、客戶認證與供應合約年限。"
+    },
+    {
+      "id": "10515745b1064902cd2e",
+      "title": "Lucrative AI demand sparks fears of automotive, industrial analog chip shortages in 2027",
+      "title_zh": "台灣觀察：CSP / 雲端需求、晶圓代工 / 製程的CSP / 雲端需求相關動態",
+      "source": "DIGITIMES Asia",
+      "url": "https://www.digitimes.com/news/a20261130PD227/industrial-automotive-demand-2027-data.html",
+      "published": "Mon, 30 Nov 2026 23:38:14 GMT",
+      "region": "taiwan",
+      "segments": [
+        "CSP / 雲端需求",
+        "晶圓代工 / 製程",
+        "先進封裝 / 測試",
+        "政策 / 地緣政治"
+      ],
+      "companies": [],
+      "importance": 5,
+      "summary_zh": "The capital spending boom in AI data centers has spilled over from leading-edge semiconductor nodes into mature process and outsourced semiconductor assembly and test (OSAT) capacity. Speaking at a CEO roundtable ahead of electronica 2026, STMicroelectronics C",
+      "investment_takeaway": "投資觀察重點在 CSP CapEx、AI 叢集擴建，以及 GPU/ASIC 需求是否轉成供應鏈訂單。"
+    },
+    {
+      "id": "0d64f65ca21503a1a641",
+      "title": "Incoming House intel chair says investigation into Nvidia scandal should focus on Alice Huang - CNN",
+      "title_zh": "國際觀察：NVIDIA、Intel的晶片設計相關動態",
+      "source": "Intel Foundry / AI Chips - Google News",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQ2cwVjZzMFJyMXNHMUNmQU5QbjlnVF91Sm5FWGhtYmFfUm9jT1RxZnBocHhMVVZlcjZ2OGZxbFJHaGdZS0NtNFFNUmtEcGR5bHMyckFaS0NxU0puQ3lXcVpuR0d5YURCdTdzNE9BX2RwUHN4S2tRSjc1enRsNEJoY2hzaGxxZ2s2bFNnVHRmOA?oc=5",
+      "published": "Sun, 29 Nov 2026 16:52:20 GMT",
+      "region": "international",
+      "segments": [
+        "晶片設計",
+        "政策 / 地緣政治"
+      ],
+      "companies": [
+        "NVIDIA",
+        "Intel"
+      ],
+      "importance": 4,
+      "summary_zh": "Incoming House intel chair says investigation into Nvidia scandal should focus on Alice Huang CNN",
+      "investment_takeaway": "投資觀察重點在出口管制、補貼與區域產能配置，可能影響長期供應鏈重組。"
+    },
+    {
+      "id": "6a694179bbfee3da58a4",
+      "title": "ASML Expands High-NA Ties With Samsung and Intel as AI Demand Builds - qz.com",
+      "title_zh": "國際觀察：Intel、Samsung的晶片設計相關動態",
+      "source": "Intel Foundry / AI Chips - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWkpJckZSRUpvVmw4WEtPWVJuNDAydk1oNXp2XzRYSmZJLUhyanNaNE1udXoyRlJlRVpfRXdkbWdzVnBtMGszSGFLV0VUVDM3MkhxM0s0YkRnOXl3bTVsZWk1c1o3UnFhcnVSMDJnalhMWEJEdGlvaUNLMVA5VHhWc1liUjA1YkRlLWNv?oc=5",
+      "published": "Mon, 30 Nov 2026 23:30:48 GMT",
+      "region": "international",
+      "segments": [
+        "晶片設計",
+        "記憶體 / HBM",
+        "設備 / 材料"
+      ],
+      "companies": [
+        "Intel",
+        "Samsung",
+        "ASML"
+      ],
+      "importance": 4,
+      "summary_zh": "ASML Expands High-NA Ties With Samsung and Intel as AI Demand Builds qz.com",
+      "investment_takeaway": "投資觀察重點在 HBM 價格、良率、客戶認證與供應合約年限。"
+    },
+    {
+      "id": "afdb600dc36eae43b3aa",
+      "title": "AI fuels healthcare investment boom, Taiwan startups aim for recovery",
+      "title_zh": "台灣觀察：Intel的晶片設計相關動態",
+      "source": "DIGITIMES Asia",
+      "url": "https://www.digitimes.com/news/a20261130PD237/healthcare-taiwan-investment-market-hardware.html",
+      "published": "Tue, 1 Dec 2026 05:06:44 GMT",
+      "region": "taiwan",
+      "segments": [
+        "晶片設計",
+        "政策 / 地緣政治"
+      ],
+      "companies": [
+        "Intel"
+      ],
+      "importance": 4,
+      "summary_zh": "Artificial intelligence (AI) hardware and software have become capital market darlings in recent years. While this has benefited Taiwan's stock market, it has also diverted capital away from other sectors, leaving healthcare startups in a tough battle for surv",
+      "investment_takeaway": "投資觀察重點在出口管制、補貼與區域產能配置，可能影響長期供應鏈重組。"
+    },
+    {
+      "id": "1867eb41f7a2f341bafc",
+      "title": "Ibiden plans JPY2 trillion fab expansion to capture long-term AI substrate demand",
+      "title_zh": "台灣觀察：晶片設計、先進封裝 / 測試的晶片設計相關動態",
+      "source": "DIGITIMES Asia",
+      "url": "https://www.digitimes.com/news/a20261201PD204/ibiden-demand-investment-substrate-expansion.html",
+      "published": "Tue, 1 Dec 2026 04:38:15 GMT",
+      "region": "taiwan",
+      "segments": [
+        "晶片設計",
+        "先進封裝 / 測試",
+        "政策 / 地緣政治"
+      ],
+      "companies": [],
+      "importance": 4,
+      "summary_zh": "Ibiden announced on November 30 that it had signed a basic agreement with the municipal government of Ono, Gifu Prefecture, Japan, to acquire land to expand IC substrate production.",
+      "investment_takeaway": "投資觀察重點在 CoWoS/先進封裝產能、載板與測試稼動率，這通常是 AI 加速器供給瓶頸。"
+    },
+    {
+      "id": "9ddfabde7ade90fac934",
+      "title": "Exclusive: US utilities eye 1,500V as Nvidia pushes 800V",
+      "title_zh": "台灣觀察：NVIDIA的CSP / 雲端需求相關動態",
+      "source": "DIGITIMES Asia",
+      "url": "https://www.digitimes.com/news/a20261201PD208/nvidia-chipmakers-data-supply-chain-equipment.html",
+      "published": "Tue, 1 Dec 2026 02:48:59 GMT",
+      "region": "taiwan",
+      "segments": [
+        "CSP / 雲端需求",
+        "晶片設計",
+        "政策 / 地緣政治"
+      ],
+      "companies": [
+        "NVIDIA"
+      ],
+      "importance": 4,
+      "summary_zh": "Some US utilities and chipmakers are pushing for 1,500V AC power for AI data centers even before Nvidia's 800V architecture reaches large-scale deployment, supply chain sources told DIGITIMES.",
+      "investment_takeaway": "投資觀察重點在 CSP CapEx、AI 叢集擴建，以及 GPU/ASIC 需求是否轉成供應鏈訂單。"
+    },
+    {
+      "id": "37fc31e2d4f39b08fe07",
+      "title": "Lam Research and ASTAR sign R&D pact on silicon photonics in Singapore",
+      "title_zh": "台灣觀察：Lam Research的設備 / 材料相關動態",
+      "source": "DIGITIMES Asia",
+      "url": "https://www.digitimes.com/news/a20261201PR200/lam-research-siph-materials-manufacturing.html",
+      "published": "Tue, 1 Dec 2026 01:41:35 GMT",
+      "region": "taiwan",
+      "segments": [
+        "設備 / 材料",
+        "政策 / 地緣政治"
+      ],
+      "companies": [
+        "Lam Research"
+      ],
+      "importance": 4,
+      "summary_zh": "Lam Research has signed a Master Research Collaboration Agreement with Singapore's Agency for Science, Technology and Research (ASTAR) to develop materials and processing technologies for next-generation silicon photonics, the US chip equipment maker said on N",
+      "investment_takeaway": "投資觀察重點在出口管制、補貼與區域產能配置，可能影響長期供應鏈重組。"
+    },
+    {
+      "id": "70fa8e0edf3aaa6e9f21",
+      "title": "China's Long March 6C puts four satellites into orbit to test space-based computing",
+      "title_zh": "台灣觀察：ASE的CSP / 雲端需求相關動態",
+      "source": "DIGITIMES Asia",
+      "url": "https://www.digitimes.com/news/a20261130PD229/data-laser-supply-chain-cloud.html",
+      "published": "Mon, 30 Nov 2026 23:39:12 GMT",
+      "region": "taiwan",
+      "segments": [
+        "CSP / 雲端需求",
+        "先進封裝 / 測試",
+        "政策 / 地緣政治"
+      ],
+      "companies": [
+        "ASE"
+      ],
+      "importance": 4,
+      "summary_zh": "China has taken another step in building computing power in space. A Long March 6C rocket placed four satellites into their planned orbits on November 29: Space-based Cloud Technology Verification 01 and 02, and Airsat-12 and 13. The satellites will next be ne",
+      "investment_takeaway": "投資觀察重點在 CSP CapEx、AI 叢集擴建，以及 GPU/ASIC 需求是否轉成供應鏈訂單。"
+    },
+    {
+      "id": "54a6b1ee0a681794208c",
+      "title": "NVIDIA and Partners Power Israel’s AI Infrastructure Buildout",
+      "title_zh": "國際觀察：NVIDIA的晶片設計相關動態",
+      "source": "NVIDIA Newsroom",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-and-partners-power-israels-ai-infrastructure-buildout",
+      "published": "Mon, 30 Nov 2026 17:00:00 GMT",
+      "region": "international",
+      "segments": [
+        "晶片設計",
+        "政策 / 地緣政治"
+      ],
+      "companies": [
+        "NVIDIA"
+      ],
+      "importance": 3,
+      "summary_zh": "NVIDIA today announced a massive AI infrastructure buildout in Israel, working with local and global partners Crusoe, Highrise AI, Nebius and SDS AI.",
+      "investment_takeaway": "投資觀察重點在出口管制、補貼與區域產能配置，可能影響長期供應鏈重組。"
+    },
+    {
+      "id": "4b3b374661e55b410393",
+      "title": "The INTW 2X Intel ETF Just Gained 26% in a Week. Could the Bulls Double Their Money With This Leveraged INTC Fund? - 24/7 Wall St.",
+      "title_zh": "國際觀察：Intel的晶片設計相關動態",
+      "source": "Intel Foundry / AI Chips - Google News",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOREV3N040dTZzTmVYbkk0MGp1TVFhc1NfVGhvMUtaV2tmYmZXSU1oT0xMcW5mSlpPRlNybTRaOXloVzJfWVNLaXVIMnA0eUlBN0Y4c3Jxc19nX3JlU0FPNWlzYnZBSkdsQlhGMk5kMUVHZ0JlbEpwY0sxbVBGUnAzcUpSUlFZY1RwM1ZYVGtDcTBsMlNnbHhHMWgwNnlBTWUzUzBhQXZWdWR5YU8tNzQ2UHZRZFY5T3k1anhCcmhmam9PbXVyaXN3eXdMU0tTblZoQ0xiWTZhUS1PLW84ZzRMY3dITXRDNFlDOEJn?oc=5",
+      "published": "Mon, 30 Nov 2026 17:03:00 GMT",
+      "region": "international",
+      "segments": [
+        "晶片設計",
+        "政策 / 地緣政治"
+      ],
+      "companies": [
+        "Intel"
+      ],
+      "importance": 3,
+      "summary_zh": "The INTW 2X Intel ETF Just Gained 26% in a Week. Could the Bulls Double Their Money With This Leveraged INTC Fund? 24/7 Wall St.",
+      "investment_takeaway": "投資觀察重點在出口管制、補貼與區域產能配置，可能影響長期供應鏈重組。"
+    },
+    {
+      "id": "595ce01f07df5396b25b",
+      "title": "Weekly Recap: Q3 results, forecast miss and foundry loss and Q4 guidance - TradingView",
+      "title_zh": "國際觀察：晶圓代工 / 製程的晶圓代工 / 製程相關動態",
+      "source": "Intel Foundry / AI Chips - Google News",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOWkZYeEw4aXJFekJ1WXo4ZUdXdDBCczdycGJDWTl4MjBOdHNzRkxoSEpacjVpNllTd1dLNjBCRDNlcl9xS1FVaWVCSWpnbnoyWnlScmM2T0FrQmdoM1d3bjFzSzQ3T0FMUk5OdFlaYkJxMW1XSWt6eHoyS3dIMlJjempUcFhOc1drNXhrRHNjVy11NWdKTl9JMlhxcmMyaWNqT2Y5elNERU9ucWJOa2JTT2tTU0RCY2p5akhTQ2RQWWo0VVpIYzRCSnliQng?oc=5",
+      "published": "Mon, 30 Nov 2026 11:00:00 GMT",
+      "region": "international",
+      "segments": [
+        "晶圓代工 / 製程"
+      ],
+      "companies": [],
+      "importance": 3,
+      "summary_zh": "Weekly Recap: Q3 results, forecast miss and foundry loss and Q4 guidance TradingView",
+      "investment_takeaway": "投資觀察重點在此消息是否影響需求能見度、產能瓶頸、價格或供應鏈議價能力。"
+    },
+    {
+      "id": "4091ab4da729c8e761ec",
+      "title": "Intel Keeps Networking Unit In-House - Wisevoter",
+      "title_zh": "國際觀察：Intel的晶片設計相關動態",
+      "source": "Intel Foundry / AI Chips - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNM0Zoc1JYQXdPVWJXcUlXRmcxOElzOXlMNGRMckM2b0hrU1IwRzNuOWpyRnBGUWhnYjctcThnU21IUlBrcE9yeklKNE1NME1ndjFjbldLdC1nLVJvR2lNLUpwYjhPQy00UnIwTjlwODFmckFMem5qWF9LWHRKZldPSVF0Q0lfM1pUYVBR?oc=5",
+      "published": "Mon, 30 Nov 2026 16:13:15 GMT",
+      "region": "international",
+      "segments": [
+        "晶片設計",
+        "政策 / 地緣政治"
+      ],
+      "companies": [
+        "Intel"
+      ],
+      "importance": 3,
+      "summary_zh": "Intel Keeps Networking Unit In-House Wisevoter",
+      "investment_takeaway": "投資觀察重點在出口管制、補貼與區域產能配置，可能影響長期供應鏈重組。"
+    },
+    {
+      "id": "3a9387c4b6c25ce391b9",
+      "title": "Congressman Hamadeh Welcomes President Trump to Arizona for TSMC’s Historic Groundbreaking - Congressman Abe Hamadeh (.gov)",
+      "title_zh": "台灣觀察：TSMC的晶圓代工 / 製程相關動態",
+      "source": "TSMC / CoWoS / Advanced Packaging - Google News",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE56UkpZRUM0azNFeWJxTjlqZlJCa0wxQjExNGpVckhHWUYzcnhCR1BodEVHQTFLNlBDOGRlUWFGNDZicHhwc2gwQkh0RjZ4RmVDN0RPd3g4OFI3UVgtcmFIeDRHTFc0VlZadXd3U0NKUW9sUEhx?oc=5",
+      "published": "Tue, 01 Dec 2026 01:51:06 GMT",
+      "region": "taiwan",
+      "segments": [
+        "晶圓代工 / 製程"
+      ],
+      "companies": [
+        "TSMC"
+      ],
+      "importance": 3,
+      "summary_zh": "Congressman Hamadeh Welcomes President Trump to Arizona for TSMC’s Historic Groundbreaking Congressman Abe Hamadeh (.gov)",
+      "investment_takeaway": "投資觀察重點在台灣供應鏈是否取得 AI 伺服器、封裝、測試或零組件增量訂單。"
+    },
+    {
+      "id": "b106ef4634bd4182efa7",
+      "title": "‘We were shocked’: Neighbors of proposed TSMC site speak out - KBTX News 3",
+      "title_zh": "台灣觀察：TSMC的晶圓代工 / 製程相關動態",
+      "source": "TSMC / CoWoS / Advanced Packaging - Google News",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPb0s3LUkxVEl2RXhMaEZBNXBkTEpTczV5dmxDNG9yd0EwU3QxdDJ3N1ZjMTdTdWxTOEV0VVhUNTd4ejlJUHJ6MmxBenlIRW9oRUMxMlFvYlJnMUM0R2xvbGYydnRNdEo4YlMxNC1JMmwwWUZTWTk3cnhSczJneXVJcHdYYXpidUdsX3l3Ym9JSzQ?oc=5",
+      "published": "Tue, 01 Dec 2026 04:32:00 GMT",
+      "region": "taiwan",
+      "segments": [
+        "晶圓代工 / 製程"
+      ],
+      "companies": [
+        "TSMC"
+      ],
+      "importance": 3,
+      "summary_zh": "‘We were shocked’: Neighbors of proposed TSMC site speak out KBTX News 3",
+      "investment_takeaway": "投資觀察重點在台灣供應鏈是否取得 AI 伺服器、封裝、測試或零組件增量訂單。"
+    },
+    {
+      "id": "9299d6effc5b77c1d7d9",
+      "title": "Huawei-rooted OpenHarmony wants to be Android of robots; RoboOH 2.0, M-Robots test ROS's grip",
+      "title_zh": "台灣觀察：ASE的先進封裝 / 測試相關動態",
+      "source": "DIGITIMES Asia",
+      "url": "https://www.digitimes.com/news/a20261201VL208/huawei-openharmony-robot-operating-system.html",
+      "published": "Tue, 1 Dec 2026 04:19:38 GMT",
+      "region": "taiwan",
+      "segments": [
+        "先進封裝 / 測試",
+        "政策 / 地緣政治"
+      ],
+      "companies": [
+        "ASE"
+      ],
+      "importance": 3,
+      "summary_zh": "China's robotics race is moving from humanoid hardware and components to operating systems and cross-device collaboration. On November 28, the 2026 OpenHarmony Technology Conference in Nanjing released RoboOH 2.0, which the OpenHarmony community calls the firs",
+      "investment_takeaway": "投資觀察重點在 CoWoS/先進封裝產能、載板與測試稼動率，這通常是 AI 加速器供給瓶頸。"
+    },
+    {
+      "id": "f25b1f7abbd67a12256b",
+      "title": "SpaceX plans 4.3GW of Bloom Energy fuel cells for US$24 billion Starbase compute site",
+      "title_zh": "台灣觀察：ASE的先進封裝 / 測試相關動態",
+      "source": "DIGITIMES Asia",
+      "url": "https://www.digitimes.com/news/a20261201VL207/spacex-fuel-texas-data-center-bloomberg.html",
+      "published": "Tue, 1 Dec 2026 03:59:52 GMT",
+      "region": "taiwan",
+      "segments": [
+        "先進封裝 / 測試",
+        "政策 / 地緣政治"
+      ],
+      "companies": [
+        "ASE"
+      ],
+      "importance": 3,
+      "summary_zh": "SpaceX plans to power a US$24 billion supercompute facility at its Starbase hub in Texas with Bloom Energy fuel cells totaling about 4.3GW, according to an air quality permit request the company filed with the Texas Commission on Environmental Quality on Novem",
+      "investment_takeaway": "投資觀察重點在 CoWoS/先進封裝產能、載板與測試稼動率，這通常是 AI 加速器供給瓶頸。"
+    },
+    {
+      "id": "b41ac9958216bf83fa30",
+      "title": "Tesla eyes EMAG acquisition to scale humanoid robot production",
+      "title_zh": "台灣觀察：ASE的先進封裝 / 測試相關動態",
+      "source": "DIGITIMES Asia",
+      "url": "https://www.digitimes.com/news/a20261201PD206/tesla-acquisition-humanoid-robot-manufacturing.html",
+      "published": "Tue, 1 Dec 2026 03:12:20 GMT",
+      "region": "taiwan",
+      "segments": [
+        "先進封裝 / 測試",
+        "政策 / 地緣政治"
+      ],
+      "companies": [
+        "ASE"
+      ],
+      "importance": 3,
+      "summary_zh": "Tesla has filed a proposed acquisition of German manufacturing systems supplier EMAG, according to a filing released by Germany's antitrust regulator on November 27. Details of the proposed transaction remain unclear.",
+      "investment_takeaway": "投資觀察重點在 CoWoS/先進封裝產能、載板與測試稼動率，這通常是 AI 加速器供給瓶頸。"
+    },
+    {
+      "id": "22eec5314e2e6e301c62",
+      "title": "Anthropic delays next model's pretraining to January as Amodei urges legal 'speed limit' on AI",
+      "title_zh": "台灣觀察：Anthropic的CSP / 雲端需求相關動態",
+      "source": "DIGITIMES Asia",
+      "url": "https://www.digitimes.com/news/a20261201VL205/anthropic-ceo-security-commercial-training.html",
+      "published": "Tue, 1 Dec 2026 02:20:39 GMT",
+      "region": "taiwan",
+      "segments": [
+        "CSP / 雲端需求",
+        "政策 / 地緣政治"
+      ],
+      "companies": [
+        "Anthropic"
+      ],
+      "importance": 3,
+      "summary_zh": "Anthropic's decision to delay its next frontier model by at least six weeks turns the company's long-running call to pace AI development into a commercial cost it now must absorb, and it lands just as US lawmakers appear more willing to legislate. In an essay ",
+      "investment_takeaway": "投資觀察重點在 CSP CapEx、AI 叢集擴建，以及 GPU/ASIC 需求是否轉成供應鏈訂單。"
+    },
+    {
+      "id": "efbb755f9d474926a284",
+      "title": "Mitsubishi Heavy takes over H3 rocket launches from JAXA; aims for up to eight per year",
+      "title_zh": "台灣觀察：政策 / 地緣政治的政策 / 地緣政治相關動態",
+      "source": "DIGITIMES Asia",
+      "url": "https://www.digitimes.com/news/a20261201VL204/mitsubishi-heavy-jaxa-rocket-launch-japan.html",
+      "published": "Tue, 1 Dec 2026 02:03:54 GMT",
+      "region": "taiwan",
+      "segments": [
+        "政策 / 地緣政治"
+      ],
+      "companies": [],
+      "importance": 3,
+      "summary_zh": "Mitsubishi Heavy Industries will take over responsibility for launching Japan's flagship H3 rocket from the Japan Aerospace Exploration Agency (JAXA), starting with the 11th flight scheduled for January 11, 2027. The two organizations outlined the transition a",
+      "investment_takeaway": "投資觀察重點在出口管制、補貼與區域產能配置，可能影響長期供應鏈重組。"
+    },
+    {
+      "id": "ab1298851fc3aa4c692b",
+      "title": "Samsung retakes India smartphone lead as net profit falls nearly 90%",
+      "title_zh": "台灣觀察：Samsung的記憶體 / HBM相關動態",
+      "source": "DIGITIMES Asia",
+      "url": "https://www.digitimes.com/news/a20261201PD201/samsung-profit-2026-market-share-sales.html",
+      "published": "Tue, 1 Dec 2026 00:40:01 GMT",
+      "region": "taiwan",
+      "segments": [
+        "記憶體 / HBM"
+      ],
+      "companies": [
+        "Samsung"
+      ],
+      "importance": 3,
+      "summary_zh": "Samsung Electronics regained first place in India's smartphone market by shipments in the third quarter of 2026, but its Indian subsidiary's profit collapsed as rising memory and other component costs squeezed margins. Analysts said Samsung had traded profitab",
+      "investment_takeaway": "投資觀察重點在 HBM 價格、良率、客戶認證與供應合約年限。"
+    },
+    {
+      "id": "8653a8921300bb41afce",
+      "title": "US drone startups surge under Pentagon's DDP, opening supply chain doors for Taiwan",
+      "title_zh": "台灣觀察：政策 / 地緣政治的政策 / 地緣政治相關動態",
+      "source": "DIGITIMES Asia",
+      "url": "https://www.digitimes.com/news/a20261130PD230/supply-chain-manufacturing-production-2026-competition.html",
+      "published": "Mon, 30 Nov 2026 23:39:38 GMT",
+      "region": "taiwan",
+      "segments": [
+        "政策 / 地緣政治"
+      ],
+      "companies": [],
+      "importance": 3,
+      "summary_zh": "The US Department of Defense's (DOD) Drone Dominance Program (DDP) is designed to build a cost-competitive drone supply chain capable of rapid mass production. Alongside traditional defense primes, the initiative has propelled a wave of smaller US drone startu",
+      "investment_takeaway": "投資觀察重點在出口管制、補貼與區域產能配置，可能影響長期供應鏈重組。"
+    },
+    {
+      "id": "8f646d34a0c27a402863",
+      "title": "GB300 Rack Named in Report as Flowing Into Shanghai; Gigabyte Clarifies: Sample Machine Shipped to Malaysia Customer at End of Last Year, Software Fully Compliant - BigGo Finance",
+      "title_zh": "台灣觀察：AI 伺服器 / 資料中心供應鏈、政策 / 地緣政治的AI 伺服器 / 資料中心供應鏈相關動態",
+      "source": "Taiwan AI Server Supply Chain - Google News",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE13MHRqVzZ2TGxxQUFLLV93cXNDdlZIWG1aNHBwajQwZ2E2cmRESzJyQm9fdUI0elNsNllqR2tJQjk2dEVzd0hwSHd5RGdQUWo2WXd2TS1qRFItR0hGZHlDYVpHazhlaUlzODJLUnBBT1lLWG4wSWc?oc=5",
+      "published": "Sun, 29 Nov 2026 15:35:00 GMT",
+      "region": "taiwan",
+      "segments": [
+        "AI 伺服器 / 資料中心供應鏈",
+        "政策 / 地緣政治"
+      ],
+      "companies": [],
+      "importance": 3,
+      "summary_zh": "GB300 Rack Named in Report as Flowing Into Shanghai; Gigabyte Clarifies: Sample Machine Shipped to Malaysia Customer at End of Last Year, Software Fully Compliant BigGo Finance",
+      "investment_takeaway": "投資觀察重點在出口管制、補貼與區域產能配置，可能影響長期供應鏈重組。"
+    },
+    {
+      "id": "4b54eb75cc820c31d539",
+      "title": "Intel (INTC) Debuts Core Series 2 Processor For Edge AI - Simply Wall St",
+      "title_zh": "國際觀察：Intel的晶片設計相關動態",
+      "source": "Intel Foundry / AI Chips - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxON0xJM1kzdUxWdG4wQV9EVUFYWXpNVlpEMElFcXU1X1NIUFNNbEF5QmVLV3UzN3YtNE1jSWIwMEdveHhEV2N4RDNhOWthbTA5YkE3OEJGRXpkNUFSeS1PdDJjMGEwOHJzNkVsNXl2bGprbGpZdmQ0ZmxoLTBOOXNCZ29ZMUpQVlJzNXJQQVI0ek9DY2hvb3FISFVfX1ZTWndhak90eUoyXzhjVnhTbWtlYldaVEx0ZlNyUDZGVmVlWmXSAcYBQVVfeXFMUHMyVElPanMzT192OUluTmo1Y3ZsbHh5dDVpaVp2MVNsbWlWRHZ2eWg5emlnRkl5RGI4RWV0ckdVYU5zbW1hQlI1T1plTjFRNHBqUThBU0d0OWFETEVObl9jajhaMmIyMm5aRlFNR1BQMFdlSUs5RF9BbDMtSWd3RVJuZzlHeF9Pd2JDUElENGdsTloya3FEZ3dRdHoyM1ZJY3ViT1RfTjJ0ejloVnJLb2ZMZGVCdVd5bUhxaWRCcUtFQnppZzVn?oc=5",
+      "published": "Mon, 30 Nov 2026 21:12:17 GMT",
+      "region": "international",
+      "segments": [
+        "晶片設計"
+      ],
+      "companies": [
+        "Intel"
+      ],
+      "importance": 2,
+      "summary_zh": "Intel (INTC) Debuts Core Series 2 Processor For Edge AI Simply Wall St",
+      "investment_takeaway": "投資觀察重點在此消息是否影響需求能見度、產能瓶頸、價格或供應鏈議價能力。"
+    },
+    {
+      "id": "c74c6b8fe723db65a291",
+      "title": "AWS builds new paths from idea to app for developers",
+      "title_zh": "國際觀察：CSP / 雲端需求的CSP / 雲端需求相關動態",
+      "source": "Amazon AWS News Blog",
+      "url": "https://aws.amazon.com/blogs/aws/aws-builds-new-paths-from-idea-to-app-for-developers/",
+      "published": "Tue, 01 Dec 2026 03:30:48 +0000",
+      "region": "international",
+      "segments": [
+        "CSP / 雲端需求"
+      ],
+      "companies": [],
+      "importance": 2,
+      "summary_zh": "AWS makes it easier for developers and their coding agents to go from idea to app, with the new AWS Amplify for modern web app deployment, shared Kiro Crew for teams, AWS Emulator, Lambda Web Functions, and more.",
+      "investment_takeaway": "投資觀察重點在 CSP CapEx、AI 叢集擴建，以及 GPU/ASIC 需求是否轉成供應鏈訂單。"
+    },
+    {
+      "id": "31c2c1087a583744cef8",
+      "title": "Acer Medical partners with Singapore institutions to assess AI osteoporosis screening",
+      "title_zh": "台灣觀察：政策 / 地緣政治的政策 / 地緣政治相關動態",
+      "source": "DIGITIMES Asia",
+      "url": "https://www.digitimes.com/news/a20261130PD235/acer-medical-medical-healthcare-performance-data.html",
+      "published": "Tue, 1 Dec 2026 03:37:58 GMT",
+      "region": "taiwan",
+      "segments": [
+        "政策 / 地緣政治"
+      ],
+      "companies": [],
+      "importance": 2,
+      "summary_zh": "Acer Medical has announced a two-year strategic collaboration with five medical, academic, and research institutions in Singapore to use its independently developed AI software VeriOsteo OP to promote the early detection of osteoporosis and fracture prevention",
+      "investment_takeaway": "投資觀察重點在出口管制、補貼與區域產能配置，可能影響長期供應鏈重組。"
+    },
+    {
+      "id": "0b74fc56a4d0f1d490d6",
+      "title": "HTC promotes Chia-te Lu to COO amid AR/VR, AI glasses push",
+      "title_zh": "台灣觀察：政策 / 地緣政治的政策 / 地緣政治相關動態",
+      "source": "DIGITIMES Asia",
+      "url": "https://www.digitimes.com/news/a20261130PD236/htc-business-management-development.html",
+      "published": "Tue, 1 Dec 2026 02:57:35 GMT",
+      "region": "taiwan",
+      "segments": [
+        "政策 / 地緣政治"
+      ],
+      "companies": [],
+      "importance": 2,
+      "summary_zh": "HTC announced on November 30 that former chief legal officer and spokesperson Chia-te Lu will take over as the company's chief operating officer (COO).",
+      "investment_takeaway": "投資觀察重點在出口管制、補貼與區域產能配置，可能影響長期供應鏈重組。"
+    },
+    {
+      "id": "95e1e7b13fa27316487d",
+      "title": "CHT shifts 2027 investment focus to 5G SA",
+      "title_zh": "台灣觀察：政策 / 地緣政治的政策 / 地緣政治相關動態",
+      "source": "DIGITIMES Asia",
+      "url": "https://www.digitimes.com/news/a20261201PD215/5g-cht-2027-investment-taiwan.html",
+      "published": "Tue, 1 Dec 2026 02:12:27 GMT",
+      "region": "taiwan",
+      "segments": [
+        "政策 / 地緣政治"
+      ],
+      "companies": [],
+      "importance": 2,
+      "summary_zh": "Chunghwa Telecom to open 5G SA service, starting in eight metro areas",
+      "investment_takeaway": "投資觀察重點在出口管制、補貼與區域產能配置，可能影響長期供應鏈重組。"
+    },
+    {
+      "id": "f1d0c4fff063a2cfcce3",
+      "title": "SpaceX, Tesla reportedly near all-stock merger as premium, regulators loom",
+      "title_zh": "台灣觀察：政策 / 地緣政治的政策 / 地緣政治相關動態",
+      "source": "DIGITIMES Asia",
+      "url": "https://www.digitimes.com/news/a20261201VL201/tesla-spacex-elon-musk-vehicle-market.html",
+      "published": "Tue, 1 Dec 2026 02:01:23 GMT",
+      "region": "taiwan",
+      "segments": [
+        "政策 / 地緣政治"
+      ],
+      "companies": [],
+      "importance": 2,
+      "summary_zh": "A combination of SpaceX and Tesla would fold Elon Musk's rocket, AI, and electric vehicle businesses into a single company worth about US$3.2 trillion at current market values, but the price Tesla shareholders demand and the scrutiny awaiting in Washington, Br",
+      "investment_takeaway": "投資觀察重點在出口管制、補貼與區域產能配置，可能影響長期供應鏈重組。"
+    },
+    {
+      "id": "4033c9e427068b413534",
+      "title": "AI labs tread carefully on code-breaking math as RSA rumor jolts markets",
+      "title_zh": "台灣觀察：未分類 / 待人工確認的未分類 / 待人工確認相關動態",
+      "source": "DIGITIMES Asia",
+      "url": "https://www.digitimes.com/news/a20261201VL206/ai-problems-security-anthropic.html",
+      "published": "Tue, 1 Dec 2026 02:35:54 GMT",
+      "region": "taiwan",
+      "segments": [
+        "未分類 / 待人工確認"
+      ],
+      "companies": [],
+      "importance": 1,
+      "summary_zh": "Advances in AI-driven mathematics are forcing frontier labs to treat cryptography as a security risk in its own right, even as an unverified rumor that an AI lab had broken RSA-2048 sent cybersecurity stocks sharply higher. What experts have seen so far points",
+      "investment_takeaway": "投資觀察重點在台灣供應鏈是否取得 AI 伺服器、封裝、測試或零組件增量訂單。"
+    },
+    {
+      "id": "0813dbfe0fca2a50f4fd",
+      "title": "Apple's Welcome Home event highlights Siri AI stability for smart homes",
+      "title_zh": "台灣觀察：未分類 / 待人工確認的未分類 / 待人工確認相關動態",
+      "source": "DIGITIMES Asia",
+      "url": "https://www.digitimes.com/news/a20261130PD228/apple-siri-tv-demand-switch.html",
+      "published": "Mon, 30 Nov 2026 23:38:50 GMT",
+      "region": "taiwan",
+      "segments": [
+        "未分類 / 待人工確認"
+      ],
+      "companies": [],
+      "importance": 1,
+      "summary_zh": "Apple's family hub has traditionally been split between HomePod and Apple TV, with personal information, voice controls, and visual presentation operating separately. At its October 2026 Welcome Home event, Apple introduced HomeView, HomePod mini 2, and the fo",
+      "investment_takeaway": "投資觀察重點在台灣供應鏈是否取得 AI 伺服器、封裝、測試或零組件增量訂單。"
+    },
+    {
+      "id": "1dab315540ca01a6346b",
+      "title": "AI supply chain eyes strong 2027 as power, regulatory pressures emerge in 2028 - digitimes",
+      "title_zh": "台灣觀察：未分類 / 待人工確認的未分類 / 待人工確認相關動態",
+      "source": "Taiwan AI Server Supply Chain - Google News",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQX2g5LUIxZ2JtY1FER3gySUx6eWx4bmhTQi1wODIyX1J6amlFdngzUU1NcEJVenpJUXVSQnhoZ2ZGWlp2MUVrVGZMOHFSZDQ0VXc0eUl2NE9WYUdyYUdYNWZpVC1ld25rVzZhX1Z3a2RTWk1OUG9JVVlzWVJuM0Z2VVZuaHNINmtkLUJnSG9xUmkwVXhV?oc=5",
+      "published": "Mon, 30 Nov 2026 23:36:47 GMT",
+      "region": "taiwan",
+      "segments": [
+        "未分類 / 待人工確認"
+      ],
+      "companies": [],
+      "importance": 1,
+      "summary_zh": "AI supply chain eyes strong 2027 as power, regulatory pressures emerge in 2028 digitimes",
+      "investment_takeaway": "投資觀察重點在台灣供應鏈是否取得 AI 伺服器、封裝、測試或零組件增量訂單。"
+    },
+    {
+      "id": "7d79008aacbc8c3eb3f8",
+      "title": "Google Reportedly Picks Intel’s EMIB-T Packaging for Its 9th-Gen TPU. Good News for Intel’s Foundry - TIKR.com",
+      "title_zh": "國際觀察：Google、Intel的晶片設計相關動態",
+      "source": "Intel Foundry / AI Chips - Google News",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQbmRJdTRIM0pNaUV1eVI1TEk1NE91RkhzUmppdGcxdkFibmNEOExfUk1JVzVRZHRIWGhPSWxPV2ZsZmFnRzNUaE12dGU3cjZkeFN6SUZwdkVlbWRULTYwZTJDb09uU3ZaM19ZTW1ZbFJvb19PYjh1TXRxVjZSdTdURk4wNkh6VFpyaDV5b25iTHp6QTRqRHJVMC1OcmVGT1VDX0ZaY2NHYmZJazJjOTZkZzNqcnFoNEozR1Vrb1RxZmxlVUwySUZVVDlvV1Fwbl9ta1MzRkpXNFVGREJkX042UEdDd2NvTWJvSGpYdVptVFpRTnNPZ1E?oc=5",
+      "published": "Mon, 30 Nov 2026 13:50:16 GMT",
+      "region": "international",
+      "segments": [
+        "晶片設計",
+        "晶圓代工 / 製程",
+        "先進封裝 / 測試"
+      ],
+      "companies": [
+        "Google",
+        "Intel"
+      ],
+      "importance": 5,
+      "summary_zh": "Google Reportedly Picks Intel’s EMIB-T Packaging for Its 9th-Gen TPU. Good News for Intel’s Foundry TIKR.com",
+      "investment_takeaway": "投資觀察重點在 CoWoS/先進封裝產能、載板與測試稼動率，這通常是 AI 加速器供給瓶頸。"
+    },
+    {
+      "id": "63d6525f259b4e20cc7f",
+      "title": "SK Hynix eyes year-end start for Ohio DRAM fab",
+      "title_zh": "台灣觀察：Intel、SK hynix的晶片設計相關動態",
+      "source": "DIGITIMES Asia",
+      "url": "https://www.digitimes.com/news/a20261130VL221/sk-hynix-dram-fab-usa-manufacturing.html",
+      "published": "Mon, 30 Nov 2026 10:19:28 GMT",
+      "region": "taiwan",
+      "segments": [
+        "晶片設計",
+        "記憶體 / HBM",
+        "政策 / 地緣政治"
+      ],
+      "companies": [
+        "Intel",
+        "SK hynix"
+      ],
+      "importance": 5,
+      "summary_zh": "SK Hynix is aiming to begin construction of a DRAM fab at Intel's semiconductor campus in New Albany, Ohio, by the end of 2026 to take advantage of US investment tax incentives, South Korea's Maeil Business Newspaper reported on November 30, citing industry so",
+      "investment_takeaway": "投資觀察重點在 HBM 價格、良率、客戶認證與供應合約年限。"
+    },
+    {
+      "id": "ec9e8a77ce54c29918c3",
+      "title": "Compal partners with SemiAnalysis to expand B300 air-cooled deployment opportunities",
+      "title_zh": "台灣觀察：NVIDIA、ASE的晶片設計相關動態",
+      "source": "DIGITIMES Asia",
+      "url": "https://www.digitimes.com/news/a20261130PD233/compal-ai-server-cooling-nvidia-partnership-performance.html",
+      "published": "Mon, 30 Nov 2026 09:18:18 GMT",
+      "region": "taiwan",
+      "segments": [
+        "晶片設計",
+        "先進封裝 / 測試",
+        "AI 伺服器 / 資料中心供應鏈"
+      ],
+      "companies": [
+        "NVIDIA",
+        "ASE"
+      ],
+      "importance": 5,
+      "summary_zh": "Compal has announced a partnership with SemiAnalysis to expand deployment opportunities for Nvidia HGX B300-based air-cooled AI servers through its 10U SGX30-2 system, combining Compal's server engineering expertise with SemiAnalysis' research experience in AI",
+      "investment_takeaway": "投資觀察重點在 CoWoS/先進封裝產能、載板與測試稼動率，這通常是 AI 加速器供給瓶頸。"
+    },
+    {
+      "id": "775862272345fb80a5b3",
+      "title": "US shuts China's Singapore-Malaysia GPU route; provinces offer up to 40% subsidies for homegrown AI compute",
+      "title_zh": "台灣觀察：CSP / 雲端需求、晶片設計的CSP / 雲端需求相關動態",
+      "source": "DIGITIMES Asia",
+      "url": "https://www.digitimes.com/news/a20261130PD221/china-ai-chip-gpu-subsidies-us-china-trade-war.html",
+      "published": "Mon, 30 Nov 2026 07:54:45 GMT",
+      "region": "taiwan",
+      "segments": [
+        "CSP / 雲端需求",
+        "晶片設計",
+        "政策 / 地緣政治"
+      ],
+      "companies": [],
+      "importance": 5,
+      "summary_zh": "The US has tightened export controls on advanced AI chips again, extending its oversight to overseas data centers. The aim is to stop Chinese companies from remotely using large-scale computing resources through third countries. New rules from the Bureau of In",
+      "investment_takeaway": "投資觀察重點在 CSP CapEx、AI 叢集擴建，以及 GPU/ASIC 需求是否轉成供應鏈訂單。"
+    },
+    {
+      "id": "251075d593fb62d4efb6",
+      "title": "Google could tap MediaTek for custom HBM5 design",
+      "title_zh": "台灣觀察：Google、ASE的晶片設計相關動態",
+      "source": "DIGITIMES Asia",
+      "url": "https://www.digitimes.com/news/a20261130VL209/google-design-mediatek-hbm-accelerator.html",
+      "published": "Mon, 30 Nov 2026 06:44:47 GMT",
+      "region": "taiwan",
+      "segments": [
+        "晶片設計",
+        "記憶體 / HBM",
+        "先進封裝 / 測試",
+        "政策 / 地緣政治"
+      ],
+      "companies": [
+        "Google",
+        "ASE",
+        "MediaTek"
+      ],
+      "importance": 5,
+      "summary_zh": "Google could tap MediaTek to design the logic base die for custom fifth-generation high-bandwidth memory (HBM5) in its tenth-generation tensor processing unit (TPU), a task traditionally handled by memory manufacturers.",
+      "investment_takeaway": "投資觀察重點在 CoWoS/先進封裝產能、載板與測試稼動率，這通常是 AI 加速器供給瓶頸。"
+    },
+    {
+      "id": "9b140fa985f9acb20b84",
+      "title": "Canon to re-enter ArF lithography market as semiconductor equipment demand rises",
+      "title_zh": "台灣觀察：Intel的晶片設計相關動態",
+      "source": "DIGITIMES Asia",
+      "url": "https://www.digitimes.com/news/a20261130PD205/canon-arf-equipment-semiconductors-demand.html",
+      "published": "Mon, 30 Nov 2026 04:43:56 GMT",
+      "region": "taiwan",
+      "segments": [
+        "晶片設計",
+        "設備 / 材料",
+        "AI 伺服器 / 資料中心供應鏈",
+        "政策 / 地緣政治"
+      ],
+      "companies": [
+        "Intel"
+      ],
+      "importance": 5,
+      "summary_zh": "Canon will reenter the argon fluoride (ArF) semiconductor lithography market in early December, when it begins accepting orders for the new FPA-6300AS6 system. The Japanese optical equipment maker announced the move on November 24, targeting semiconductor manu",
+      "investment_takeaway": "投資觀察重點在出口管制、補貼與區域產能配置，可能影響長期供應鏈重組。"
+    },
+    {
+      "id": "704af342e5d2523c0632",
+      "title": "Samsung says AI SSD demand exceeds expectations",
+      "title_zh": "台灣觀察：Intel、Samsung的CSP / 雲端需求相關動態",
+      "source": "DIGITIMES Asia",
+      "url": "https://www.digitimes.com/news/a20261130VL205/samsung-ssd-pcie-demand-data.html",
+      "published": "Mon, 30 Nov 2026 04:33:43 GMT",
+      "region": "taiwan",
+      "segments": [
+        "CSP / 雲端需求",
+        "晶片設計",
+        "記憶體 / HBM",
+        "政策 / 地緣政治"
+      ],
+      "companies": [
+        "Intel",
+        "Samsung"
+      ],
+      "importance": 5,
+      "summary_zh": "Samsung Electronics said demand for enterprise solid-state drives (SSDs) used in artificial intelligence (AI) data centers has far exceeded its expectations, accelerating the adoption of faster storage and driving demand for higher-capacity drives.",
+      "investment_takeaway": "投資觀察重點在 CSP CapEx、AI 叢集擴建，以及 GPU/ASIC 需求是否轉成供應鏈訂單。"
+    },
+    {
+      "id": "16d2034da02057816d4c",
+      "title": "Jensen Huang's comeback didn't close the case: Congress turns to Nvidia's lawyer, Commerce over Megaspeed",
+      "title_zh": "台灣觀察：NVIDIA、Intel的晶片設計相關動態",
+      "source": "DIGITIMES Asia",
+      "url": "https://www.digitimes.com/news/a20261130VL207/nvidia-jensen-huang-chips-governance.html",
+      "published": "Mon, 30 Nov 2026 04:13:22 GMT",
+      "region": "taiwan",
+      "segments": [
+        "晶片設計",
+        "先進封裝 / 測試",
+        "政策 / 地緣政治"
+      ],
+      "companies": [
+        "NVIDIA",
+        "Intel",
+        "ASE"
+      ],
+      "importance": 5,
+      "summary_zh": "A week after returning to the top job at Nvidia, Jensen Huang faces Congress on two questions: how Nvidia's most advanced chips ended up in China, and whether he himself was a target of Chinese intelligence. The stakes go beyond one executive. The hearings wil",
+      "investment_takeaway": "投資觀察重點在 CoWoS/先進封裝產能、載板與測試稼動率，這通常是 AI 加速器供給瓶頸。"
+    },
+    {
+      "id": "8b01c8c3017420d5c8dd",
+      "title": "Does Taiwan's local election map say anything about its chip heartland?",
+      "title_zh": "台灣觀察：TSMC的晶圓代工 / 製程相關動態",
+      "source": "DIGITIMES Asia",
+      "url": "https://www.digitimes.com/news/a20261130VL217/taiwan-tsmc-election-2026.html",
+      "published": "Mon, 30 Nov 2026 09:10:43 GMT",
+      "region": "taiwan",
+      "segments": [
+        "晶圓代工 / 製程",
+        "政策 / 地緣政治"
+      ],
+      "companies": [
+        "TSMC"
+      ],
+      "importance": 4,
+      "summary_zh": "Taiwan's ruling party did better in TSMC's host cities and counties than nationwide, with one notable exception.",
+      "investment_takeaway": "投資觀察重點在出口管制、補貼與區域產能配置，可能影響長期供應鏈重組。"
+    },
+    {
+      "id": "575266b871b0360455e9",
+      "title": "DIGITIMES Insight: Nvidia deepens automotive AI push as cross-industry tech sharing and commercialization take center stage",
+      "title_zh": "台灣觀察：NVIDIA、Intel的晶片設計相關動態",
+      "source": "DIGITIMES Asia",
+      "url": "https://www.digitimes.com/news/a20261130PD222/nvidia-automotive-autonomous-driving-data-center-training-digitimes.html",
+      "published": "Mon, 30 Nov 2026 08:45:51 GMT",
+      "region": "taiwan",
+      "segments": [
+        "晶片設計",
+        "政策 / 地緣政治"
+      ],
+      "companies": [
+        "NVIDIA",
+        "Intel"
+      ],
+      "importance": 4,
+      "summary_zh": "Recent executive changes at Nvidia are expected to have a limited impact on its existing automotive business, according to DIGITIMES Intelligence. Nvidia has already built a comprehensive tech stack spanning AI model training, simulation, validation, and in-ve",
+      "investment_takeaway": "投資觀察重點在出口管制、補貼與區域產能配置，可能影響長期供應鏈重組。"
+    },
+    {
+      "id": "9e3e775464233bfa1cf5",
+      "title": "Samsung reportedly starts building second Texas chip fab",
+      "title_zh": "台灣觀察：Samsung的晶圓代工 / 製程相關動態",
+      "source": "DIGITIMES Asia",
+      "url": "https://www.digitimes.com/news/a20261130VL213/samsung-texas-fab-investment-production.html",
+      "published": "Mon, 30 Nov 2026 08:37:22 GMT",
+      "region": "taiwan",
+      "segments": [
+        "晶圓代工 / 製程",
+        "記憶體 / HBM"
+      ],
+      "companies": [
+        "Samsung"
+      ],
+      "importance": 4,
+      "summary_zh": "Samsung Electronics has reportedly begun building its second semiconductor fabrication plant in Taylor, Texas, targeting volume production in 2030 as demand for advanced-node chips outpaces capacity expansion.",
+      "investment_takeaway": "投資觀察重點在 HBM 價格、良率、客戶認證與供應合約年限。"
+    },
+    {
+      "id": "6abe2cafe3077cd98726",
+      "title": "Micron warns of tighter DRAM supply in 2027 and 2028",
+      "title_zh": "台灣觀察：Micron的記憶體 / HBM相關動態",
+      "source": "DIGITIMES Asia",
+      "url": "https://www.digitimes.com/news/a20261130VL208/micron-dram-capacity-2027.html",
+      "published": "Mon, 30 Nov 2026 06:36:20 GMT",
+      "region": "taiwan",
+      "segments": [
+        "記憶體 / HBM",
+        "政策 / 地緣政治"
+      ],
+      "companies": [
+        "Micron"
+      ],
+      "importance": 4,
+      "summary_zh": "Micron Technology expects DRAM supply to be even tighter in 2027 and 2028 than in 2026, with buyers securing only about half of their requested volumes this year, the head of its Japanese unit told Nikkei.",
+      "investment_takeaway": "投資觀察重點在 HBM 價格、良率、客戶認證與供應合約年限。"
+    },
+    {
+      "id": "1da3afbfd7105fe7734c",
+      "title": "Samsung reportedly plans Galaxy AI subscription as paid mobile AI nears",
+      "title_zh": "台灣觀察：Samsung的記憶體 / HBM相關動態",
+      "source": "DIGITIMES Asia",
+      "url": "https://www.digitimes.com/news/a20261130PD231/samsung-galaxy-smartphone-mobile-ai-applications.html",
+      "published": "Mon, 30 Nov 2026 09:28:15 GMT",
+      "region": "taiwan",
+      "segments": [
+        "記憶體 / HBM",
+        "政策 / 地緣政治"
+      ],
+      "companies": [
+        "Samsung"
+      ],
+      "importance": 3,
+      "summary_zh": "Samsung Electronics is reportedly considering launching a paid \"Galaxy AI Premium\" subscription for mobile devices such as smartphones, with the service priced initially at US$5 per month and US$48 for a full-year subscription. Subscribers would receive four t",
+      "investment_takeaway": "投資觀察重點在 HBM 價格、良率、客戶認證與供應合約年限。"
+    },
+    {
+      "id": "ed7c8a1d441bb5cc1252",
+      "title": "Ubtech targets industrial automation with Walker S3's 2,070-TOPS humanoid robot platform",
+      "title_zh": "台灣觀察：Intel的晶片設計相關動態",
+      "source": "DIGITIMES Asia",
+      "url": "https://www.digitimes.com/news/a20261130VL216/humanoid-robot-commercial-industrial-demand.html",
+      "published": "Mon, 30 Nov 2026 09:00:13 GMT",
+      "region": "taiwan",
+      "segments": [
+        "晶片設計",
+        "政策 / 地緣政治"
+      ],
+      "companies": [
+        "Intel"
+      ],
+      "importance": 3,
+      "summary_zh": "Ubtech Robotics unveiled a new humanoid robot model, the Walker S3, on November 29, which boasts improvements in intelligence and hardware. The industrial robot is set to launch as humanoids gradually begin entering commercial applications, but whether this de",
+      "investment_takeaway": "投資觀察重點在出口管制、補貼與區域產能配置，可能影響長期供應鏈重組。"
+    },
+    {
+      "id": "bff8646abf480e84d750",
+      "title": "DeepSeek at 10% of the cost: Kai-Fu Lee says efficiency won't beat OpenAI's talent edge",
+      "title_zh": "台灣觀察：OpenAI的CSP / 雲端需求相關動態",
+      "source": "DIGITIMES Asia",
+      "url": "https://www.digitimes.com/news/a20261130VL215/deepseek-cost-talent-efficiency-openai.html",
+      "published": "Mon, 30 Nov 2026 08:49:27 GMT",
+      "region": "taiwan",
+      "segments": [
+        "CSP / 雲端需求",
+        "政策 / 地緣政治"
+      ],
+      "companies": [
+        "OpenAI"
+      ],
+      "importance": 3,
+      "summary_zh": "DeepSeek may be about 10% behind US frontier models while running at 5% to 10% of their cost, according to Kai-Fu Lee. The question now is how long that advantage lasts, with DeepSeek short of compute, raising prices and moving onto Chinese chips.",
+      "investment_takeaway": "投資觀察重點在 CSP CapEx、AI 叢集擴建，以及 GPU/ASIC 需求是否轉成供應鏈訂單。"
+    },
+    {
+      "id": "db0e3b4daf2b9323b6b8",
+      "title": "Samsung and LG raise TV factory utilization as premium demand offsets weak market",
+      "title_zh": "台灣觀察：Samsung、ASE的記憶體 / HBM相關動態",
+      "source": "DIGITIMES Asia",
+      "url": "https://www.digitimes.com/news/a20261130PD207/samsung-lg-tv-demand.html",
+      "published": "Mon, 30 Nov 2026 07:18:23 GMT",
+      "region": "taiwan",
+      "segments": [
+        "記憶體 / HBM",
+        "先進封裝 / 測試"
+      ],
+      "companies": [
+        "Samsung",
+        "ASE"
+      ],
+      "importance": 3,
+      "summary_zh": "Samsung Electronics and LG Electronics increased utilization at their TV and monitor factories during the first three quarters of 2026, despite sluggish global demand, as both companies expanded premium Mini LED, Micro RGB and OLED offerings to raise average s",
+      "investment_takeaway": "投資觀察重點在 CoWoS/先進封裝產能、載板與測試稼動率，這通常是 AI 加速器供給瓶頸。"
+    },
+    {
+      "id": "553cd07dac6a90905bbb",
+      "title": "Analysis: Toyota Industries' 90% market share makes it an AI expansion bottleneck",
+      "title_zh": "台灣觀察：政策 / 地緣政治的政策 / 地緣政治相關動態",
+      "source": "DIGITIMES Asia",
+      "url": "https://www.digitimes.com/news/a20261130PD214/expansion-toyota-industries-demand-fiberglass-cloth-price.html",
+      "published": "Mon, 30 Nov 2026 04:25:35 GMT",
+      "region": "taiwan",
+      "segments": [
+        "政策 / 地緣政治"
+      ],
+      "companies": [],
+      "importance": 3,
+      "summary_zh": "Surging global demand for AI infrastructure has triggered persistent shortages and price hikes across upstream PCB materials. Supply chain checks indicate that fiberglass cloth has posted the steepest price gains of any material in 2026, as high-end demand cro",
+      "investment_takeaway": "投資觀察重點在出口管制、補貼與區域產能配置，可能影響長期供應鏈重組。"
+    },
+    {
+      "id": "05e9df1989cc5a9ae5c4",
+      "title": "Nvidia's Jensen Huang removed from GTC speaker list as he faces US lawmakers' questions",
+      "title_zh": "台灣觀察：NVIDIA的晶片設計相關動態",
+      "source": "DIGITIMES Asia",
+      "url": "https://www.digitimes.com/news/a20261130VL210/nvidia-gtc-ceo-jensen-huang-chips.html",
+      "published": "Mon, 30 Nov 2026 04:11:10 GMT",
+      "region": "taiwan",
+      "segments": [
+        "晶片設計",
+        "政策 / 地緣政治"
+      ],
+      "companies": [
+        "NVIDIA"
+      ],
+      "importance": 3,
+      "summary_zh": "Nvidia CEO Jensen Huang is unlikely to appear at the company's GTC developer conference in Washington, DC this week due to scheduled meetings with Congressional lawmakers also taking place on the same days. The company will host sessions explaining AI industry",
+      "investment_takeaway": "投資觀察重點在出口管制、補貼與區域產能配置，可能影響長期供應鏈重組。"
+    },
+    {
+      "id": "c16dd31e7fbbf26b6635",
+      "title": "E-paper expands beyond e-readers",
+      "title_zh": "台灣觀察：設備 / 材料的設備 / 材料相關動態",
+      "source": "DIGITIMES Asia",
+      "url": "https://www.digitimes.com/news/a20261130PD220/e-paper-adoption-shipments-iot-market.html",
+      "published": "Mon, 30 Nov 2026 08:30:00 GMT",
+      "region": "taiwan",
+      "segments": [
+        "設備 / 材料"
+      ],
+      "companies": [],
+      "importance": 2,
+      "summary_zh": "Advances in color displays and the growing adoption of Internet of Things (IoT) devices are expanding the market for e-paper beyond traditional e-readers into retail, education, and office equipment. Growth in the e-paper module market is outpacing other displ",
+      "investment_takeaway": "投資觀察重點在台灣供應鏈是否取得 AI 伺服器、封裝、測試或零組件增量訂單。"
+    },
+    {
+      "id": "2e3e1ce8e4a797b688f2",
+      "title": "BOE takeover speculation intensifies as panel maker Visionox plans to issue new shares",
+      "title_zh": "台灣觀察：政策 / 地緣政治的政策 / 地緣政治相關動態",
+      "source": "DIGITIMES Asia",
+      "url": "https://www.digitimes.com/news/a20261130PD202/boe-visionox-takeover-government-kunshan.html",
+      "published": "Mon, 30 Nov 2026 07:08:29 GMT",
+      "region": "taiwan",
+      "segments": [
+        "政策 / 地緣政治"
+      ],
+      "companies": [],
+      "importance": 2,
+      "summary_zh": "BOE Technology Group reportedly discussed acquiring Visionox with senior officials from the Hefei municipal government. At the same time, Visionox announced plans to issue new shares to selected investors, a move intended to support business development and st",
+      "investment_takeaway": "投資觀察重點在出口管制、補貼與區域產能配置，可能影響長期供應鏈重組。"
+    },
+    {
+      "id": "757a485e110063f3576c",
+      "title": "Micron's Taoyuan fab faces uncertain future as labor dispute deepens; Tongluo facility ramps up",
+      "title_zh": "台灣觀察：Micron的記憶體 / HBM相關動態",
+      "source": "DIGITIMES Asia",
+      "url": "https://www.digitimes.com/news/a20261130PD201/micron-labor-fab-taiwan-manufacturing.html",
+      "published": "Mon, 30 Nov 2026 06:55:11 GMT",
+      "region": "taiwan",
+      "segments": [
+        "記憶體 / HBM"
+      ],
+      "companies": [
+        "Micron"
+      ],
+      "importance": 2,
+      "summary_zh": "The labor dispute at Micron Technology's Taoyuan facility continues to intensify, raising concerns over the site's long-term future.",
+      "investment_takeaway": "投資觀察重點在 HBM 價格、良率、客戶認證與供應合約年限。"
+    },
+    {
+      "id": "3d22773fed2b73935484",
+      "title": "Samsung eyes 2027 factory trials for its first humanoid robot",
+      "title_zh": "台灣觀察：Samsung的記憶體 / HBM相關動態",
+      "source": "DIGITIMES Asia",
+      "url": "https://www.digitimes.com/news/a20261130VL211/samsung-humanoid-robot-production-2027.html",
+      "published": "Mon, 30 Nov 2026 05:44:59 GMT",
+      "region": "taiwan",
+      "segments": [
+        "記憶體 / HBM"
+      ],
+      "companies": [
+        "Samsung"
+      ],
+      "importance": 2,
+      "summary_zh": "Samsung Electronics is reportedly planning to unveil its first internally developed humanoid robot at CES 2027 in January and begin factory trials in the second half of 2027.",
+      "investment_takeaway": "投資觀察重點在 HBM 價格、良率、客戶認證與供應合約年限。"
+    },
+    {
+      "id": "26ca5092dbad20630bc3",
+      "title": "Designing Custom Evaluation Metrics in ADK for NL2SQL Data Agents",
+      "title_zh": "國際觀察：Google、ASE的CSP / 雲端需求相關動態",
+      "source": "Google Cloud Blog",
+      "url": "https://cloud.google.com/blog/topics/developers-practitioners/designing-custom-evaluation-metrics-in-adk-for-nl2sql-data-agents/",
+      "published": "Tue, 01 Dec 2026 03:44:00 +0000",
+      "region": "international",
+      "segments": [
+        "CSP / 雲端需求",
+        "晶片設計",
+        "先進封裝 / 測試",
+        "政策 / 地緣政治"
+      ],
+      "companies": [
+        "Google",
+        "ASE"
+      ],
+      "importance": 5,
+      "summary_zh": "Enterprise Natural Language to SQL (NL2SQL) systems have evolved from single-shot query translators into autonomous data agents. Built with frameworks like Google's Agent Development Kit (ADK) and connected to cloud data warehouses like BigQuery, these agents ",
+      "investment_takeaway": "投資觀察重點在 CSP CapEx、AI 叢集擴建，以及 GPU/ASIC 需求是否轉成供應鏈訂單。"
+    },
+    {
+      "id": "b06f9ce50908e0acba95",
+      "title": "Taiwan’s Gigabyte says Nvidia servers reportedly in China were shipped to Malaysia - TechCrunch",
+      "title_zh": "台灣觀察：NVIDIA的晶片設計相關動態",
+      "source": "Taiwan AI Server Supply Chain - Google News",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZnNZY3o3QUJGQVYweEdvX2VYYmpwZmw5TjJ0a2ZZa3VPR1JDWE51Q3dNbm5VOXZtR3JOenJZYkEzYWJKYm00MGFlMlJQVnIwc3dPY001cXlsUlp6NHR3RWVZQmZQNkJ6YTlkRnl0Y1ZVOGJyOEt5VkY3aTBjaDhHNUFkSnFnOF8zTDk3cXlkZ09oZThTdzJTaUFpdFBMNHotQi1ybGhNTnJjUU8wOWhIaUtuMHI?oc=5",
+      "published": "Mon, 30 Nov 2026 15:45:19 GMT",
+      "region": "taiwan",
+      "segments": [
+        "晶片設計",
+        "AI 伺服器 / 資料中心供應鏈",
+        "政策 / 地緣政治"
+      ],
+      "companies": [
+        "NVIDIA"
+      ],
+      "importance": 5,
+      "summary_zh": "Taiwan’s Gigabyte says Nvidia servers reportedly in China were shipped to Malaysia TechCrunch",
+      "investment_takeaway": "投資觀察重點在出口管制、補貼與區域產能配置，可能影響長期供應鏈重組。"
+    },
+    {
+      "id": "5d785c1252ec48255aa4",
+      "title": "Nvidia's Southeast Asia AI server freeze cuts China's GPU rental route, rewrites who gets its chips - digitimes",
+      "title_zh": "台灣觀察：NVIDIA的晶片設計相關動態",
+      "source": "Taiwan AI Server Supply Chain - Google News",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQy1WeVYxOHplVm0yaDB1am8yTnVkdDhaQVNaSGxqRkxQNVY5a0Z3Slh1ZHY2QWdmNFRNcldtWHdlU21BdUZBY1hSMklFUy1QT0ZSZWJJU0hSV3ZTMDdCc0Q0RjUybHVkR0E4Z242b3RHa3FmWEVHZ3ctd18xLWRnYjZ3eE1MZ0MzcllvTWNFRlQ?oc=5",
+      "published": "Mon, 30 Nov 2026 04:00:29 GMT",
+      "region": "taiwan",
+      "segments": [
+        "晶片設計",
+        "AI 伺服器 / 資料中心供應鏈",
+        "政策 / 地緣政治"
+      ],
+      "companies": [
+        "NVIDIA"
+      ],
+      "importance": 5,
+      "summary_zh": "Nvidia's Southeast Asia AI server freeze cuts China's GPU rental route, rewrites who gets its chips digitimes",
+      "investment_takeaway": "投資觀察重點在出口管制、補貼與區域產能配置，可能影響長期供應鏈重組。"
+    },
+    {
+      "id": "9620196298da103ed44d",
+      "title": "NVIDIA Announces Expanded National Security and Export Controls Compliance Programs",
+      "title_zh": "國際觀察：NVIDIA的晶片設計相關動態",
+      "source": "NVIDIA Newsroom",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs",
+      "published": "Mon, 30 Nov 2026 14:00:00 GMT",
+      "region": "international",
+      "segments": [
+        "晶片設計",
+        "政策 / 地緣政治"
+      ],
+      "companies": [
+        "NVIDIA"
+      ],
+      "importance": 4,
+      "summary_zh": "NVIDIA (NASDAQ: NVDA) today announced an expansion of its national security and export control compliance programs to strengthen oversight of how its technology is sold, deployed and accessed worldwide.",
+      "investment_takeaway": "投資觀察重點在出口管制、補貼與區域產能配置，可能影響長期供應鏈重組。"
+    },
+    {
+      "id": "cd6987bd002777d9aa8e",
+      "title": "Billionaire Stanley Druckenmiller Sold 94% of His TSMC Stake and All of His Alphabet Shares in Q3. Here’s the Brilliant Stock He Added. - The Motley Fool",
+      "title_zh": "台灣觀察：TSMC的晶圓代工 / 製程相關動態",
+      "source": "TSMC / CoWoS / Advanced Packaging - Google News",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPLXV6TXZPNHNaNm9MZHpYY0dpOS1GZUFQaHVtSUpMNTFORUZSUldyTkZqY2lmYlJWVzJEV0d5WjhLUHBHUUZtUktTOHFRMVhEZlAwc0FNV3V5cEt0YjltaGowOGwzRlVqZVRnWXNqcGNGaTVPc3hkMlpNVFNfZjd2YXVEamVPMHEzX2FacTJzUWhsUmhJQkFacFhkQnlNQTNDQWlkS183RnlqckRqdWdNWVM4WFFfdG1UeHhmNDR3bjRFMkplQUk1N1RYdFQ4S29YMzJEbENMZXdMbTNZb1ZOZ1pVdjUxR2ZtdDEySg?oc=5",
+      "published": "Wed, 25 Nov 2026 16:17:02 GMT",
+      "region": "taiwan",
+      "segments": [
+        "晶圓代工 / 製程"
+      ],
+      "companies": [
+        "TSMC"
+      ],
+      "importance": 3,
+      "summary_zh": "Billionaire Stanley Druckenmiller Sold 94% of His TSMC Stake and All of His Alphabet Shares in Q3. Here’s the Brilliant Stock He Added. The Motley Fool",
+      "investment_takeaway": "投資觀察重點在台灣供應鏈是否取得 AI 伺服器、封裝、測試或零組件增量訂單。"
+    },
+    {
+      "id": "5df39d8276a6f82e21d3",
+      "title": "New Taipei-Delhi flights to unlock bilateral opportunities: Indian envoy - Focus Taiwan",
+      "title_zh": "台灣觀察：政策 / 地緣政治的政策 / 地緣政治相關動態",
+      "source": "Taiwan AI Server Supply Chain - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE55SkNWVGVNbmZ0TG5aczI2Yko3MGRWWG1PRzRndTA0eHkwU1BfNGxSWDFwNDlvaTVNckpjV3laREdsMG5mWjEwVmhYalNldHVodVB2STBTNA?oc=5",
+      "published": "Mon, 30 Nov 2026 10:28:00 GMT",
+      "region": "taiwan",
+      "segments": [
+        "政策 / 地緣政治"
+      ],
+      "companies": [],
+      "importance": 3,
+      "summary_zh": "New Taipei-Delhi flights to unlock bilateral opportunities: Indian envoy Focus Taiwan",
+      "investment_takeaway": "投資觀察重點在出口管制、補貼與區域產能配置，可能影響長期供應鏈重組。"
+    },
+    {
+      "id": "f45c5475e8b2b1038e15",
+      "title": "Stock Market Today, Nov. 27: Chip Stocks Rebound Sharply on Broad AI Enthusiasm - The Globe and Mail",
+      "title_zh": "國際觀察：政策 / 地緣政治的政策 / 地緣政治相關動態",
+      "source": "Intel Foundry / AI Chips - Google News",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPWUoxUVBPeFVaX2R4Y3lUN3pWczlZNjZEcE9WMEYyVmpxcUZqQ0FIU3BLNk1TNDBiV0JfT1M0bFVCVTI3RFJLdzhjVk9UWExIUEt6d2FLV0ZKUXFFTFpsbE91WjJMOFZsNTVQQWtUNGUyYnVIWlhiSmlpRUdUaEM4SzlWdGZrMGtQdWN5ZUpESU5VT0xGenBlVFFPZTYwUzNDaXdJQXJmUFZxNDBrSml2YkhVb3pkMFBzQ1ZEWGpIbi16TlBLbzAxR3B5RkwtelRiQ1ZacGlQY0Z4dUZrckdsay15Uzk2WnRzd1lpdGdvMnFvSzA?oc=5",
+      "published": "Fri, 27 Nov 2026 22:53:30 GMT",
+      "region": "international",
+      "segments": [
+        "政策 / 地緣政治"
+      ],
+      "companies": [],
+      "importance": 2,
+      "summary_zh": "Stock Market Today, Nov. 27: Chip Stocks Rebound Sharply on Broad AI Enthusiasm The Globe and Mail",
+      "investment_takeaway": "投資觀察重點在出口管制、補貼與區域產能配置，可能影響長期供應鏈重組。"
+    },
+    {
+      "id": "8400f1ba000e2035f1f0",
+      "title": "Intel Rides Chip Rebound as Bernstein Cuts Rating and Shareholders Sue Over Disclosure - ad-hoc-news.de",
+      "title_zh": "國際觀察：Intel的晶片設計相關動態",
+      "source": "Intel Foundry / AI Chips - Google News",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNRFhadmlydjFnakQtWUN4YlRqNmY0TXNRLWhkWnFRbGsybWhDVDQzajR4YkZZOEdEVldxRFo5a196YVM5aE5sUXdhYnVYVWUzcG5fbEVUUlAyTWRnWGdwZkZFR2tSR01jVG1fSXJnVC1IcFdscUZQVmgwcFJkZk9FVE5uQjZnQ1REQTdJWkRxUjh2UHBfWC1MYk4wdDVJYW9WdnM5N0FxbG11TGZ4QWNwLUxtdGR2ck5Td0lXZlZmdldOSjVud3lBTjdoSEd5UThGTHozQmwwVjdKWXZQc0c1a1p4bkVraDF2bThVZXk0VQ?oc=5",
+      "published": "Sat, 28 Nov 2026 13:23:51 GMT",
+      "region": "international",
+      "segments": [
+        "晶片設計"
+      ],
+      "companies": [
+        "Intel"
+      ],
+      "importance": 2,
+      "summary_zh": "Intel Rides Chip Rebound as Bernstein Cuts Rating and Shareholders Sue Over Disclosure ad-hoc-news.de",
+      "investment_takeaway": "投資觀察重點在此消息是否影響需求能見度、產能瓶頸、價格或供應鏈議價能力。"
+    },
+    {
+      "id": "e0387c5498cd2e164c43",
+      "title": "Taiwan's Cathay Taiwan Tech Leader ETF (00881) Overhauls Dividend Mechanism; December 16 Ex-Dividend of NT$1.35 Brings Full-Year Payout Yield to Nearly 20% - BigGo Finance",
+      "title_zh": "台灣觀察：政策 / 地緣政治的政策 / 地緣政治相關動態",
+      "source": "Taiwan AI Server Supply Chain - Google News",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4tVHlZV0dNWG5rV1ZUYUxjZm9uMmhGREdXZjhDc25Da195SFZDYzZDNy1YUlRNdVlnei1tQ1BZcVhTMFJaY0dvRVFIMmdkdzBRcmZMSWFzZ2g0eHZleXJlbDMtNDdPRnhLeGNWS1ZRZTNveG1qQVE?oc=5",
+      "published": "Mon, 30 Nov 2026 10:36:00 GMT",
+      "region": "taiwan",
+      "segments": [
+        "政策 / 地緣政治"
+      ],
+      "companies": [],
+      "importance": 2,
+      "summary_zh": "Taiwan's Cathay Taiwan Tech Leader ETF (00881) Overhauls Dividend Mechanism; December 16 Ex-Dividend of NT$1.35 Brings Full-Year Payout Yield to Nearly 20% BigGo Finance",
+      "investment_takeaway": "投資觀察重點在出口管制、補貼與區域產能配置，可能影響長期供應鏈重組。"
+    },
+    {
+      "id": "58ad003d966294eaea58",
+      "title": "India roundup: Tata advances chip packaging expansion as US policy threats cloud India's tech ambitions",
+      "title_zh": "台灣觀察：CSP / 雲端需求、先進封裝 / 測試的CSP / 雲端需求相關動態",
+      "source": "DIGITIMES Asia",
+      "url": "https://www.digitimes.com/news/a20261127VL202/india-roundup-data-expansion-infrastructure-manufacturing-packaging.html",
+      "published": "Sun, 29 Nov 2026 23:51:14 GMT",
+      "region": "taiwan",
+      "segments": [
+        "CSP / 雲端需求",
+        "先進封裝 / 測試",
+        "政策 / 地緣政治"
+      ],
+      "companies": [],
+      "importance": 5,
+      "summary_zh": "Tata Electronics is accelerating its semiconductor expansion in Assam, while proposed US tariffs and threatened taxes on overseas data centers raise uncertainty over India's manufacturing competitiveness and AI infrastructure investments.",
+      "investment_takeaway": "投資觀察重點在 CSP CapEx、AI 叢集擴建，以及 GPU/ASIC 需求是否轉成供應鏈訂單。"
+    },
+    {
+      "id": "29f771600806612c0aef",
+      "title": "Late to the AI boom, TDK turns its 80% grip on TMR sensors into a US$635 million physical AI bet",
+      "title_zh": "台灣觀察：Intel的CSP / 雲端需求相關動態",
+      "source": "DIGITIMES Asia",
+      "url": "https://www.digitimes.com/news/a20261127PD221/tdk-component-physical-ai-demand-sensor.html",
+      "published": "Sun, 29 Nov 2026 23:50:51 GMT",
+      "region": "taiwan",
+      "segments": [
+        "CSP / 雲端需求",
+        "晶片設計",
+        "政策 / 地緣政治"
+      ],
+      "companies": [
+        "Intel"
+      ],
+      "importance": 5,
+      "summary_zh": "Japanese electronic component maker TDK is preparing to expand production capacity for high-end magnetic sensors. It wants to capture growing demand for these components in cars, humanoid robots, and artificial intelligence (AI) data centers.",
+      "investment_takeaway": "投資觀察重點在 CSP CapEx、AI 叢集擴建，以及 GPU/ASIC 需求是否轉成供應鏈訂單。"
+    },
+    {
+      "id": "9ad06d5af887063d6252",
+      "title": "Slower Memory-Price Growth Could Ease Costs for Taiwan AI Server Makers - www.tokenpost.com",
+      "title_zh": "台灣觀察：ASE的記憶體 / HBM相關動態",
+      "source": "Taiwan AI Server Supply Chain - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA0cC0zdU9WTDBPeDJZenFPWWFDUHJjTkoxamRtaWVyRTRxeXFtX2ZScVNVbmpneE96WEdtSU5pSlRqQWN6NWxZNkhnOXFRaFZaM2h4STFIdkQ?oc=5",
+      "published": "Sun, 29 Nov 2026 12:57:04 GMT",
+      "region": "taiwan",
+      "segments": [
+        "記憶體 / HBM",
+        "先進封裝 / 測試",
+        "AI 伺服器 / 資料中心供應鏈",
+        "政策 / 地緣政治"
+      ],
+      "companies": [
+        "ASE"
+      ],
+      "importance": 5,
+      "summary_zh": "Slower Memory-Price Growth Could Ease Costs for Taiwan AI Server Makers www.tokenpost.com",
+      "investment_takeaway": "投資觀察重點在 CoWoS/先進封裝產能、載板與測試稼動率，這通常是 AI 加速器供給瓶頸。"
+    },
+    {
+      "id": "6f19ae33e6255ae53e2c",
+      "title": "DIGITIMES Insight: Robotaxi market to reach US$860M in 2026 as fleet deployment shifts from scaling up to global expansion",
+      "title_zh": "台灣觀察：ASE的先進封裝 / 測試相關動態",
+      "source": "DIGITIMES Asia",
+      "url": "https://www.digitimes.com/news/a20261127PD218/2026-market-digitimes-robotaxi-expansion.html",
+      "published": "Sun, 29 Nov 2026 23:50:32 GMT",
+      "region": "taiwan",
+      "segments": [
+        "先進封裝 / 測試",
+        "政策 / 地緣政治"
+      ],
+      "companies": [
+        "ASE"
+      ],
+      "importance": 4,
+      "summary_zh": "DIGITIMES estimates that 2026 will mark the first year of explosive growth for the global robotaxi market. The overall market is expected to reach US$860 million, representing annual growth of 102.1%, while the global fleet will exceed 13,000 vehicles, an annu",
+      "investment_takeaway": "投資觀察重點在 CoWoS/先進封裝產能、載板與測試稼動率，這通常是 AI 加速器供給瓶頸。"
+    },
+    {
+      "id": "bdc68389b9936a2694d2",
+      "title": "MiTAC sees clear 2027 growth as global capacity expansion limits US tariff exposure",
+      "title_zh": "台灣觀察：政策 / 地緣政治的政策 / 地緣政治相關動態",
+      "source": "DIGITIMES Asia",
+      "url": "https://www.digitimes.com/news/a20261127PD215/mitac-2027-growth-capacity-expansion-business.html",
+      "published": "Sun, 29 Nov 2026 23:50:12 GMT",
+      "region": "taiwan",
+      "segments": [
+        "政策 / 地緣政治"
+      ],
+      "companies": [],
+      "importance": 4,
+      "summary_zh": "MiTAC Holdings remains confident in its 2027 growth prospects, with expanded global production capacity and strong order visibility helping cushion tariff risks and industry uncertainties, company president Billy Ho said. Despite tighter US AI regulations, pow",
+      "investment_takeaway": "投資觀察重點在出口管制、補貼與區域產能配置，可能影響長期供應鏈重組。"
+    },
+    {
+      "id": "20bef6e71baf06d20027",
+      "title": "Samsung Display expands as LG Display retreats, reflecting diverging OLED investment strategies",
+      "title_zh": "台灣觀察：Samsung的記憶體 / HBM相關動態",
+      "source": "DIGITIMES Asia",
+      "url": "https://www.digitimes.com/news/a20261127PD212/investment-sdc-lg-display-production-panel.html",
+      "published": "Sun, 29 Nov 2026 23:49:53 GMT",
+      "region": "taiwan",
+      "segments": [
+        "記憶體 / HBM",
+        "政策 / 地緣政治"
+      ],
+      "companies": [
+        "Samsung"
+      ],
+      "importance": 3,
+      "summary_zh": "South Korea's two leading panel makers, Samsung Display (SDC) and LG Display (LGD), are adopting sharply different investment strategies in response to shifting demand patterns in the OLED market.",
+      "investment_takeaway": "投資觀察重點在 HBM 價格、良率、客戶認證與供應合約年限。"
+    },
+    {
+      "id": "02a29700d30c6118138c",
+      "title": "Taiwan voted to end its nuclear phaseout. What does that mean for the AI boom? - digitimes",
+      "title_zh": "台灣觀察：ASE的先進封裝 / 測試相關動態",
+      "source": "Taiwan AI Server Supply Chain - Google News",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNM0p0c3JsLU85cTZUTlJNd0pSaVdxOFE3UDR1OVNsV1pzdmpMcGFZZWNxdVk3WklkeS03d3NxYlNUVWxoenlNUE83SXNVTWFRemtJeEpqVEZVSHZvMkt2aDkxOWJpWGs0a3lFN2loaFJON2l2RGswMHVxc2JVU0wtaWNfR2xOM1ZiaERXUDBTOW90dXVjb3V2Xw?oc=5",
+      "published": "Mon, 30 Nov 2026 03:39:01 GMT",
+      "region": "taiwan",
+      "segments": [
+        "先進封裝 / 測試",
+        "政策 / 地緣政治"
+      ],
+      "companies": [
+        "ASE"
+      ],
+      "importance": 3,
+      "summary_zh": "Taiwan voted to end its nuclear phaseout. What does that mean for the AI boom? digitimes",
+      "investment_takeaway": "投資觀察重點在 CoWoS/先進封裝產能、載板與測試稼動率，這通常是 AI 加速器供給瓶頸。"
+    },
+    {
+      "id": "b02a8523e52a9c59bb28",
+      "title": "Intel Corporation (INTC) stock price, news, quote and history - Yahoo Finance Singapore",
+      "title_zh": "國際觀察：Intel的晶片設計相關動態",
+      "source": "Intel Foundry / AI Chips - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE95MGptU21XWDZrTzRVekxEZzEtVkFPeGQyNEQtWWt2cG8wV1VJa2hUY0RzTE1lN3lmYk5tTzd6eVFibUw5R050OUZYYzNicVE3Z0E?oc=5",
+      "published": "Sat, 28 Nov 2026 01:53:36 GMT",
+      "region": "international",
+      "segments": [
+        "晶片設計"
+      ],
+      "companies": [
+        "Intel"
+      ],
+      "importance": 2,
+      "summary_zh": "Intel Corporation (INTC) stock price, news, quote and history Yahoo Finance Singapore",
+      "investment_takeaway": "投資觀察重點在此消息是否影響需求能見度、產能瓶頸、價格或供應鏈議價能力。"
+    },
+    {
+      "id": "c583a947be7f4aaf2d86",
+      "title": "No impact on JHM Consolidation from proposed new tariffs - analyst - The Star",
+      "title_zh": "台灣觀察：政策 / 地緣政治的政策 / 地緣政治相關動態",
+      "source": "Taiwan AI Server Supply Chain - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUVcwTXBnc2NKOWdPM1lFWURvX2FQdmVRLURpU1lwb3N2ejNfQ1EyZDMyVkk3OWFpdkNYV2htelZfTlBWeUx6MXprTGZzYU5QN1R2R21STDJMdTJLSnRaSERYRkluN0lGZWFNUUw0c2w5NlpCclhqak1pZ3BEd0lDemg1R2p2Qkh5NFE5eXE1R243TWVwbGp4bjlVTEpoVjY1czlMYThBSFdEZEZuMUszTTlLNGRuU09R?oc=5",
+      "published": "Mon, 30 Nov 2026 01:30:00 GMT",
+      "region": "taiwan",
+      "segments": [
+        "政策 / 地緣政治"
+      ],
+      "companies": [],
+      "importance": 2,
+      "summary_zh": "No impact on JHM Consolidation from proposed new tariffs - analyst The Star",
+      "investment_takeaway": "投資觀察重點在出口管制、補貼與區域產能配置，可能影響長期供應鏈重組。"
+    },
+    {
+      "id": "4a6c80749e9f629ee2a6",
+      "title": "Bloom Energy's Quanta Contract Is a Signed Deal in a Sea of Maybe - ad-hoc-news.de",
+      "title_zh": "台灣觀察：Quanta的AI 伺服器 / 資料中心供應鏈相關動態",
+      "source": "Taiwan AI Server Supply Chain - Google News",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOT2xVaHNhcHBDZERJVGdsdHl0clJPQkt5S3poMDlLNHc1cDNjMDJvazN1azhBLVNTR0JQUXhObmJIc3NUdWdPS3JtRWc5UHV2WU5Xc2tvemZOLXppNFQ1VFBuaTQ1S0dIQXMzdVpOd1lqb3ppSGd1NEFEaktwb1ktX2J1Yk9jaml4LUxlYTlKV1RIMEtmaXhBOFhJWkNSODFUM1NCSjFkWEY5WkhzV0tHZUtrbHJtTXpwSWdkRFdhQ0JlUUE5cUVROGVpWm5SdEtlb2Rv?oc=5",
+      "published": "Sun, 29 Nov 2026 01:42:42 GMT",
+      "region": "taiwan",
+      "segments": [
+        "AI 伺服器 / 資料中心供應鏈"
+      ],
+      "companies": [
+        "Quanta"
+      ],
+      "importance": 2,
+      "summary_zh": "Bloom Energy's Quanta Contract Is a Signed Deal in a Sea of Maybe ad-hoc-news.de",
+      "investment_takeaway": "投資觀察重點在台灣供應鏈是否取得 AI 伺服器、封裝、測試或零組件增量訂單。"
+    },
+    {
+      "id": "32b7fe1e128491d480eb",
+      "title": "Europe's largest satellite factory opens in Belgium to support Starlink rival IRIS2",
+      "title_zh": "台灣觀察：未分類 / 待人工確認的未分類 / 待人工確認相關動態",
+      "source": "DIGITIMES Asia",
+      "url": "https://www.digitimes.com/news/a20261127PD223/europe-starlink-belgium-communications-leo.html",
+      "published": "Sun, 29 Nov 2026 23:51:04 GMT",
+      "region": "taiwan",
+      "segments": [
+        "未分類 / 待人工確認"
+      ],
+      "companies": [],
+      "importance": 1,
+      "summary_zh": "Belgian satellite manufacturer Aerospacelab, which is set to change its name to Ectro on November 30, has inaugurated Europe's largest satellite factory in southern Belgium, covering approximately 20,000m2.",
+      "investment_takeaway": "投資觀察重點在台灣供應鏈是否取得 AI 伺服器、封裝、測試或零組件增量訂單。"
+    },
+    {
+      "id": "5bfa7db31b454e442a31",
+      "title": "Nvidia's Southeast Asia AI server freeze cuts China's GPU rental route, rewrites who gets its chips",
+      "title_zh": "台灣觀察：NVIDIA的晶片設計相關動態",
+      "source": "DIGITIMES Asia",
+      "url": "https://www.digitimes.com/news/a20261130VL206/nvidia-chips-asia-shipping-licensing.html",
+      "published": "Mon, 30 Nov 2026 04:00:29 GMT",
+      "region": "taiwan",
+      "segments": [
+        "晶片設計",
+        "AI 伺服器 / 資料中心供應鏈",
+        "政策 / 地緣政治"
+      ],
+      "companies": [
+        "NVIDIA"
+      ],
+      "importance": 5,
+      "summary_zh": "Nvidia has reportedly told server partners to stop shipping AI systems to Malaysia, Singapore, Thailand, and Indonesia. These are the main places where Chinese developers rent Nvidia computing power they cannot legally buy. The move follows a new US rule aimed",
+      "investment_takeaway": "投資觀察重點在出口管制、補貼與區域產能配置，可能影響長期供應鏈重組。"
+    },
+    {
+      "id": "5524098b5af413c63b58",
+      "title": "Samsung foundry could land Amazon, Google server CPU orders",
+      "title_zh": "台灣觀察：Amazon、Google的CSP / 雲端需求相關動態",
+      "source": "DIGITIMES Asia",
+      "url": "https://www.digitimes.com/news/a20261130VL204/samsung-google-amazon-cpu-demand.html",
+      "published": "Mon, 30 Nov 2026 03:54:51 GMT",
+      "region": "taiwan",
+      "segments": [
+        "CSP / 雲端需求",
+        "晶片設計",
+        "晶圓代工 / 製程",
+        "記憶體 / HBM",
+        "AI 伺服器 / 資料中心供應鏈"
+      ],
+      "companies": [
+        "Amazon",
+        "Google",
+        "Intel",
+        "TSMC",
+        "Samsung"
+      ],
+      "importance": 5,
+      "summary_zh": "Samsung Electronics has emerged as a potential second foundry supplier for Amazon's and Google's next-generation server processors as growing demand for artificial intelligence (AI) chips strains TSMC's advanced-node capacity.",
+      "investment_takeaway": "投資觀察重點在 CSP CapEx、AI 叢集擴建，以及 GPU/ASIC 需求是否轉成供應鏈訂單。"
+    },
+    {
+      "id": "a485fa2b99aeb99ebb07",
+      "title": "Gigabyte probes how GB300 rack reached Shanghai, says customer barred from resale",
+      "title_zh": "台灣觀察：NVIDIA的CSP / 雲端需求相關動態",
+      "source": "DIGITIMES Asia",
+      "url": "https://www.digitimes.com/news/a20261130PD223/gigabyte-nvidia-shanghai-data-center.html",
+      "published": "Mon, 30 Nov 2026 03:19:48 GMT",
+      "region": "taiwan",
+      "segments": [
+        "CSP / 雲端需求",
+        "晶片設計",
+        "AI 伺服器 / 資料中心供應鏈",
+        "政策 / 地緣政治"
+      ],
+      "companies": [
+        "NVIDIA"
+      ],
+      "importance": 5,
+      "summary_zh": "Gigabyte Technology is investigating how one of its Nvidia GB300 server racks reportedly ended up at a data center in Shanghai. Speaking at a press conference at its headquarters on November 30, the company said that if the rack is indeed there, its customer l",
+      "investment_takeaway": "投資觀察重點在 CSP CapEx、AI 叢集擴建，以及 GPU/ASIC 需求是否轉成供應鏈訂單。"
+    },
+    {
+      "id": "c65f77bd40dc9697b47b",
+      "title": "US AI chip controls put Johor-Singapore data center growth at risk",
+      "title_zh": "台灣觀察：Intel的CSP / 雲端需求相關動態",
+      "source": "DIGITIMES Asia",
+      "url": "https://www.digitimes.com/news/a20261130PD218/data-center-exports-capacity-investment-johor.html",
+      "published": "Mon, 30 Nov 2026 02:45:55 GMT",
+      "region": "taiwan",
+      "segments": [
+        "CSP / 雲端需求",
+        "晶片設計",
+        "政策 / 地緣政治"
+      ],
+      "companies": [
+        "Intel"
+      ],
+      "importance": 5,
+      "summary_zh": "Stricter US controls on artificial intelligence chip exports are increasing pressure on data center operators in Singapore and Malaysia, potentially weakening the investment appeal of the Johor-Singapore Special Economic Zone (JS-SEZ). The scrutiny followed th",
+      "investment_takeaway": "投資觀察重點在 CSP CapEx、AI 叢集擴建，以及 GPU/ASIC 需求是否轉成供應鏈訂單。"
+    },
+    {
+      "id": "33036e3b6f8caec9d846",
+      "title": "8-inch foundries approach full capacity as AI demand drives price increases",
+      "title_zh": "台灣觀察：Intel、ASE的CSP / 雲端需求相關動態",
+      "source": "DIGITIMES Asia",
+      "url": "https://www.digitimes.com/news/a20261130PD206/samsung-8-inch-wafer-capacity-demand-price-2026.html",
+      "published": "Mon, 30 Nov 2026 02:35:22 GMT",
+      "region": "taiwan",
+      "segments": [
+        "CSP / 雲端需求",
+        "晶片設計",
+        "先進封裝 / 測試",
+        "政策 / 地緣政治"
+      ],
+      "companies": [
+        "Intel",
+        "ASE"
+      ],
+      "importance": 5,
+      "summary_zh": "Major global 8-inch semiconductor foundries were operating at or near full capacity in late 2026 as demand from artificial intelligence (AI) data centers pushed up orders for power management chips and other components. The capacity squeeze was prompting manuf",
+      "investment_takeaway": "投資觀察重點在 CSP CapEx、AI 叢集擴建，以及 GPU/ASIC 需求是否轉成供應鏈訂單。"
+    },
+    {
+      "id": "8c9ae24d890e1c6c75b7",
+      "title": "Weekly news roundup: Memory giants strike multi-year deals; Intel 18A hits 70% yield",
+      "title_zh": "台灣觀察：Microsoft、NVIDIA的CSP / 雲端需求相關動態",
+      "source": "DIGITIMES Asia",
+      "url": "https://www.digitimes.com/news/a20261130VL200/weekly-news-roundup-micron-samsung-sk-hynix-intel-capacity-demand-2026.html",
+      "published": "Mon, 30 Nov 2026 02:20:40 GMT",
+      "region": "taiwan",
+      "segments": [
+        "CSP / 雲端需求",
+        "晶片設計",
+        "晶圓代工 / 製程",
+        "記憶體 / HBM",
+        "先進封裝 / 測試",
+        "政策 / 地緣政治"
+      ],
+      "companies": [
+        "Microsoft",
+        "NVIDIA",
+        "Intel",
+        "TSMC"
+      ],
+      "importance": 5,
+      "summary_zh": "This week's coverage (November 23 to November 29) highlights how AI-driven demand is encouraging memory makers and customers to sign multi-year agreements, deposits, and capacity commitments; Intel reported improved 18A yields and outlined its 14A roadmap, whi",
+      "investment_takeaway": "投資觀察重點在 CSP CapEx、AI 叢集擴建，以及 GPU/ASIC 需求是否轉成供應鏈訂單。"
+    },
+    {
+      "id": "ab66fa3945f780dda6c0",
+      "title": "Nvidia Southeast Asia exports face uncertainty as ASIC rivals eye TSMC capacity",
+      "title_zh": "台灣觀察：NVIDIA、TSMC的CSP / 雲端需求相關動態",
+      "source": "DIGITIMES Asia",
+      "url": "https://www.digitimes.com/news/a20261130PD200/nvidia-capacity-2026-asic-tsmc.html",
+      "published": "Mon, 30 Nov 2026 02:10:15 GMT",
+      "region": "taiwan",
+      "segments": [
+        "CSP / 雲端需求",
+        "晶片設計",
+        "晶圓代工 / 製程",
+        "政策 / 地緣政治"
+      ],
+      "companies": [
+        "NVIDIA",
+        "TSMC"
+      ],
+      "importance": 5,
+      "summary_zh": "On November 16, 2026, the US Department of Commerce's Bureau of Industry and Security (BIS) unveiled new remote-access rules requiring export licenses for advanced AI chips shipped to Indonesia, Malaysia, Singapore, Thailand, and Brazil. The move puts Southeas",
+      "investment_takeaway": "投資觀察重點在 CSP CapEx、AI 叢集擴建，以及 GPU/ASIC 需求是否轉成供應鏈訂單。"
+    },
+    {
+      "id": "e7e4bd745819cf2f942f",
+      "title": "SK Hynix targets TSMC 3nm talent for customized HBM expansion",
+      "title_zh": "台灣觀察：Intel、TSMC的晶片設計相關動態",
+      "source": "DIGITIMES Asia",
+      "url": "https://www.digitimes.com/news/a20261130PD208/sk-hynix-hbm-3nm-tsmc-talent.html",
+      "published": "Mon, 30 Nov 2026 01:51:41 GMT",
+      "region": "taiwan",
+      "segments": [
+        "晶片設計",
+        "晶圓代工 / 製程",
+        "記憶體 / HBM",
+        "政策 / 地緣政治"
+      ],
+      "companies": [
+        "Intel",
+        "TSMC",
+        "SK hynix"
+      ],
+      "importance": 5,
+      "summary_zh": "SK Hynix launched a November 2026 recruitment campaign focused on high-bandwidth memory (HBM), high-bandwidth flash memory (HBF), and artificial intelligence research, seeking engineers with advanced semiconductor process experience, including TSMC 3nm experti",
+      "investment_takeaway": "投資觀察重點在 HBM 價格、良率、客戶認證與供應合約年限。"
+    },
+    {
+      "id": "02b88c8d974d8ac2b8f5",
+      "title": "Gigabyte says GB300 rack found in Shanghai was a licensed sample shipped to Malaysia",
+      "title_zh": "台灣觀察：NVIDIA的CSP / 雲端需求相關動態",
+      "source": "DIGITIMES Asia",
+      "url": "https://www.digitimes.com/news/a20261130PD211/gigabyte-shanghai-bloomberg-nvidia-data-center.html",
+      "published": "Mon, 30 Nov 2026 01:40:37 GMT",
+      "region": "taiwan",
+      "segments": [
+        "CSP / 雲端需求",
+        "晶片設計",
+        "AI 伺服器 / 資料中心供應鏈",
+        "政策 / 地緣政治"
+      ],
+      "companies": [
+        "NVIDIA"
+      ],
+      "importance": 5,
+      "summary_zh": "Gigabyte said an Nvidia GB300 NVL72 rack that Bloomberg traced to a Shanghai data center was a sample unit shipped to a Malaysian customer in late 2025 under a valid export license.",
+      "investment_takeaway": "投資觀察重點在 CSP CapEx、AI 叢集擴建，以及 GPU/ASIC 需求是否轉成供應鏈訂單。"
+    },
+    {
+      "id": "5a9e95e7c7a7e187a7cb",
+      "title": "Foxlink AI computing center fully leased, long-term customer accounts for 80% of capacity",
+      "title_zh": "台灣觀察：Intel、ASE的晶片設計相關動態",
+      "source": "DIGITIMES Asia",
+      "url": "https://www.digitimes.com/news/a20261129PD200/foxlink-capacity-revenue-business-cables.html",
+      "published": "Mon, 30 Nov 2026 01:33:02 GMT",
+      "region": "taiwan",
+      "segments": [
+        "晶片設計",
+        "先進封裝 / 測試",
+        "政策 / 地緣政治"
+      ],
+      "companies": [
+        "Intel",
+        "ASE"
+      ],
+      "importance": 5,
+      "summary_zh": "Connector and cable manufacturer Cheng Uei Precision Industry (Foxlink) said at an investor conference on November 27 that its artificial intelligence (AI) computing center, established at the company's Minquan plant in Tucheng, Taiwan, is now fully leased and",
+      "investment_takeaway": "投資觀察重點在 CoWoS/先進封裝產能、載板與測試稼動率，這通常是 AI 加速器供給瓶頸。"
+    },
+    {
+      "id": "a1b4c8919c2bc214402d",
+      "title": "AI infrastructure demand doubles Toshiba's operating profit in fiscal 2026 first half",
+      "title_zh": "台灣觀察：CSP / 雲端需求、設備 / 材料的CSP / 雲端需求相關動態",
+      "source": "DIGITIMES Asia",
+      "url": "https://www.digitimes.com/news/a20261130PD203/toshiba-2026-operating-profit-demand-infrastructure.html",
+      "published": "Mon, 30 Nov 2026 01:29:44 GMT",
+      "region": "taiwan",
+      "segments": [
+        "CSP / 雲端需求",
+        "設備 / 材料",
+        "政策 / 地緣政治"
+      ],
+      "companies": [],
+      "importance": 5,
+      "summary_zh": "Toshiba doubled operating profit year over year in the first half of fiscal 2026, covering April through September 2026, as AI-driven investment lifted demand for data center infrastructure, power equipment, and high-capacity hard disk drives (HDDs). The Japan",
+      "investment_takeaway": "投資觀察重點在 CSP CapEx、AI 叢集擴建，以及 GPU/ASIC 需求是否轉成供應鏈訂單。"
+    },
+    {
+      "id": "11441dd28af6f0a6950b",
+      "title": "Huawei chips, 250 miles of fiber: China's Guangdong Province turns Shaoguan City into its AI compute engine",
+      "title_zh": "台灣觀察：ASE的先進封裝 / 測試相關動態",
+      "source": "DIGITIMES Asia",
+      "url": "https://www.digitimes.com/news/a20261130PD215/guangdong-chips-huawei-shenzhen-data.html",
+      "published": "Mon, 30 Nov 2026 02:24:55 GMT",
+      "region": "taiwan",
+      "segments": [
+        "先進封裝 / 測試",
+        "政策 / 地緣政治"
+      ],
+      "companies": [
+        "ASE"
+      ],
+      "importance": 4,
+      "summary_zh": "Guangdong is making Shaoguan, in the province's mountainous north, its main base for large-scale AI computing. The goal is more than 800 EFLOPS (FP16) there by 2030, with network latency to the province's major cities kept within 5 milliseconds.",
+      "investment_takeaway": "投資觀察重點在 CoWoS/先進封裝產能、載板與測試稼動率，這通常是 AI 加速器供給瓶頸。"
+    },
+    {
+      "id": "ba2b30b306aac369c646",
+      "title": "AUO sells Huaya plant in Taiwan to SPIL for NT$19.7 billion",
+      "title_zh": "台灣觀察：Quanta的AI 伺服器 / 資料中心供應鏈相關動態",
+      "source": "DIGITIMES Asia",
+      "url": "https://www.digitimes.com/news/a20261127PD227/auo-plant-spil-quanta-taiwan.html",
+      "published": "Mon, 30 Nov 2026 01:09:48 GMT",
+      "region": "taiwan",
+      "segments": [
+        "AI 伺服器 / 資料中心供應鏈",
+        "政策 / 地緣政治"
+      ],
+      "companies": [
+        "Quanta"
+      ],
+      "importance": 4,
+      "summary_zh": "AUO has found a new buyer for its Huaya plant in Taoyuan, Taiwan, approximately one month after its planned sale to Quanta Computer fell through. The company announced on November 27 that its board of directors approved the sale of land, buildings, and related",
+      "investment_takeaway": "投資觀察重點在出口管制、補貼與區域產能配置，可能影響長期供應鏈重組。"
+    },
+    {
+      "id": "bd78accdf26026e60fcf",
+      "title": "South Korea's exports top US$1 trillion, nearly double global average growth rate",
+      "title_zh": "台灣觀察：政策 / 地緣政治的政策 / 地緣政治相關動態",
+      "source": "DIGITIMES Asia",
+      "url": "https://www.digitimes.com/news/a20261130PD219/south-korea-exports-economic-growth-2026.html",
+      "published": "Mon, 30 Nov 2026 03:28:28 GMT",
+      "region": "taiwan",
+      "segments": [
+        "政策 / 地緣政治"
+      ],
+      "companies": [],
+      "importance": 3,
+      "summary_zh": "South Korea's cumulative exports in 2026 have surpassed US$1 trillion for the first time, reaching a historic milestone. Analysts said exports have grown at nearly twice the global average over the past 60-plus years, becoming a key driver of economic growth, ",
+      "investment_takeaway": "投資觀察重點在出口管制、補貼與區域產能配置，可能影響長期供應鏈重組。"
+    },
+    {
+      "id": "c3cbb7ba2cc155d6208d",
+      "title": "VoltaSphere plans US manufacturing as non-China battery demand rises",
+      "title_zh": "台灣觀察：政策 / 地緣政治的政策 / 地緣政治相關動態",
+      "source": "DIGITIMES Asia",
+      "url": "https://www.digitimes.com/news/a20261130PD212/manufacturing-demand-supply-chain-vehicle-taiwan.html",
+      "published": "Mon, 30 Nov 2026 03:06:46 GMT",
+      "region": "taiwan",
+      "segments": [
+        "政策 / 地緣政治"
+      ],
+      "companies": [],
+      "importance": 3,
+      "summary_zh": "The US drone industry is accelerating efforts to build a non-China supply chain, making battery components in propulsion systems a key entry point for Taiwan suppliers. VoltaSphere Technology is actively developing a non-China battery cell and battery module s",
+      "investment_takeaway": "投資觀察重點在出口管制、補貼與區域產能配置，可能影響長期供應鏈重組。"
+    },
+    {
+      "id": "a57421f5f0923cae7003",
+      "title": "FAA system failures spur emergency equipment orders for Loop Telecommunication",
+      "title_zh": "台灣觀察：CSP / 雲端需求、設備 / 材料的CSP / 雲端需求相關動態",
+      "source": "DIGITIMES Asia",
+      "url": "https://www.digitimes.com/news/a20261130PD216/equipment-data-infrastructure-demand-electricity.html",
+      "published": "Mon, 30 Nov 2026 02:58:03 GMT",
+      "region": "taiwan",
+      "segments": [
+        "CSP / 雲端需求",
+        "設備 / 材料"
+      ],
+      "companies": [],
+      "importance": 3,
+      "summary_zh": "AI data centers are driving up global electricity demand, accelerating power infrastructure expansion worldwide. At the same time, rising risks from AI-powered cyberattacks are prompting critical infrastructure operators to strengthen their communications netw",
+      "investment_takeaway": "投資觀察重點在 CSP CapEx、AI 叢集擴建，以及 GPU/ASIC 需求是否轉成供應鏈訂單。"
+    },
+    {
+      "id": "a8192c9f5e824c771d53",
+      "title": "Can Taiwan's nuclear vote keep up with AI-driven power demand?",
+      "title_zh": "台灣觀察：政策 / 地緣政治的政策 / 地緣政治相關動態",
+      "source": "DIGITIMES Asia",
+      "url": "https://www.digitimes.com/news/a20261130VL203/taiwan-nuclear-government-electricity-2026.html",
+      "published": "Mon, 30 Nov 2026 03:39:01 GMT",
+      "region": "taiwan",
+      "segments": [
+        "政策 / 地緣政治"
+      ],
+      "companies": [],
+      "importance": 2,
+      "summary_zh": "The November referendum gives Taiwan's government a mandate to change energy policy. Getting nuclear electricity back onto the grid will take safety reviews, new operating licenses, and time.",
+      "investment_takeaway": "投資觀察重點在出口管制、補貼與區域產能配置，可能影響長期供應鏈重組。"
+    },
+    {
+      "id": "9c93cfa0d6377b5f9ca2",
+      "title": "Lite-On targets premium AR glasses market with single-chip RGB microLED modules",
+      "title_zh": "台灣觀察：政策 / 地緣政治的政策 / 地緣政治相關動態",
+      "source": "DIGITIMES Asia",
+      "url": "https://www.digitimes.com/news/a20261130PD213/microled-lite-on-smart-glasses-ar-glasses-ar.html",
+      "published": "Mon, 30 Nov 2026 02:35:46 GMT",
+      "region": "taiwan",
+      "segments": [
+        "政策 / 地緣政治"
+      ],
+      "companies": [],
+      "importance": 2,
+      "summary_zh": "Augmented reality (AR) smart glasses are emerging as a key high-value application for microLED technology. Lite-On Technology sees its optoelectronics business as a core growth driver and has moved beyond its traditional business model of selling standalone LE",
+      "investment_takeaway": "投資觀察重點在出口管制、補貼與區域產能配置，可能影響長期供應鏈重組。"
+    },
+    {
+      "id": "1449983b8fbce0b897e3",
+      "title": "International Class Frigate expands to nine markets with Lockheed Martin warship weapons",
+      "title_zh": "台灣觀察：未分類 / 待人工確認的未分類 / 待人工確認相關動態",
+      "source": "DIGITIMES Asia",
+      "url": "https://www.digitimes.com/news/a20261130PD204/lockheed-martin-design-launch-2026.html?chid=10",
+      "published": "Mon, 30 Nov 2026 01:18:42 GMT",
+      "region": "taiwan",
+      "segments": [
+        "未分類 / 待人工確認"
+      ],
+      "companies": [],
+      "importance": 1,
+      "summary_zh": "Gibbs & Cox's International Class light frigate has been promoted to nine potential markets through a weapons configuration from Lockheed Martin, with the concept positioned for escort, anti-submarine, and surface warfare missions. The package was presented at",
+      "investment_takeaway": "投資觀察重點在台灣供應鏈是否取得 AI 伺服器、封裝、測試或零組件增量訂單。"
+    },
+    {
+      "id": "e32f62cc573496c44196",
+      "title": "Alice Huang is 'really the key person' in Nvidia-China chip probe, says incoming House intel chair | Hindustan Times - Hindustan Times",
+      "title_zh": "國際觀察：NVIDIA、Intel的晶片設計相關動態",
+      "source": "Intel Foundry / AI Chips - Google News",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxObTB1SlZlQVU3cjluVHdvOThSZG1Ybnl0VGpMRV84eHRYdGZrcDBLc1AyTnNzeHVnVzRmQVhZRzlOakFpczFQaVltWUh3SmVfVnB5S2xUYU51VlIydTgyeXlmY3dXZG9ScVdLS1c1Wi03RFFMSzBUdTgtZE1SMXVyeWN3cW9TMnVBNDZyR0JxNXA3SmR5U2VFXzJNR2h6ZVVyTzhldTFNMWZjVmNvQmppdldPc0VkWk0tSDZoSThsMDBfRzlRckttcDFObGgxTkZsdU1SRWxNMmp3NHhVLXUwV0RDQVZPd1hLSmpQc0F3LU1vZkpLMGlQZGJB0gH_AUFVX3lxTFBENWkwT21CLVMwSmlNbnI5djhoandIOXJHRmlLRm52Nm95cHdNOGo0ZGMwdlMtbElWS1hvcnl3SktnZkgtRl9LUXdRQk9DSkRyZmVLc0NXQ3NWMnA5ZTdDQ1JiMXNpSzQ4dy15ZExuTnVFVzVzcHFtSWNTckRlem56TlBITkJPUjFWTWVyQmVqQjNsUFpPUV9UVEdyS3F5VkdhakZZbDZXZDZ0THdiZklEUWhwdVJvdUVNV2FyT05FTDY1NGx1dHFCVGhZVFFWODRLTEYzRWhPd0Ruc3hMTW9YYUZrcktHN2xkLVQ2ejctZ3N2TlA4cTRDNUJfNjNxbw?oc=5",
+      "published": "Sun, 29 Nov 2026 18:27:21 GMT",
+      "region": "international",
+      "segments": [
+        "晶片設計",
+        "政策 / 地緣政治"
+      ],
+      "companies": [
+        "NVIDIA",
+        "Intel"
+      ],
+      "importance": 5,
+      "summary_zh": "Alice Huang is 'really the key person' in Nvidia-China chip probe, says incoming House intel chair | Hindustan Times Hindustan Times",
+      "investment_takeaway": "投資觀察重點在出口管制、補貼與區域產能配置，可能影響長期供應鏈重組。"
+    },
+    {
+      "id": "f4ba0bc3d757a266f452",
+      "title": "House Intel Chair Says Nvidia Chip Probe Should Focus on Alice Huang, Not Jensen Huang - Times Now",
+      "title_zh": "國際觀察：NVIDIA、Intel的晶片設計相關動態",
+      "source": "Intel Foundry / AI Chips - Google News",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOM09qZHhPTWlUZHlYREdOb0FhYkhUR2Z5OXVlR3FVbWg3NW5wSXNpcXBrQjlxWkMwVHUyaWVQVWxXM004LW5QdThOVW9NREtkVE1ESjR1alBlXzNzZjd3VE5nOC1jUi1yOVNzNFM2SzR0bWo2TlZleF9qckpId21uVmFlWXJqb1k0cmI1UHN6LThoOE11RkdQcVduZ1V0WjFxNXQ2TThHRldSRHJxYU1FNllwZVlMMzl5RWw1OHFJdjlQeE45RnE2ZVJKZ003OFRzb2MzSTNpbDhWUTNYODNSYkVYSdIB6AFBVV95cUxPbUhXUE9GekxVNU5qdGxRU3ZjT3BwUzRURE5CandBQzF2TU50aVBRT2p2aWltU2ZpMW54RjhQMlJ3d3R1VEN4azVjLW5SeXlsYzB3ZHVfQlFOTUtGai1SOHZMX2FPNWJDTXMta21DeVU3OTZ3NjRSaDJ5OE9oWGk2V1BBT2pZUldwV1BBNUFTbE01NUJiQVg0ZlRXOXZSa3Rjejl3d2ZzaXE3MUZIclQ4cWR5M0RDRUFyRWd1czJna0dSQURGZHRiZVp2NnBza3A4NFYxZ2VjSFlYM2lhZ2lvVVRsYjBRekF2?oc=5",
+      "published": "Sun, 29 Nov 2026 18:23:48 GMT",
+      "region": "international",
+      "segments": [
+        "晶片設計",
+        "政策 / 地緣政治"
+      ],
+      "companies": [
+        "NVIDIA",
+        "Intel"
+      ],
+      "importance": 4,
+      "summary_zh": "House Intel Chair Says Nvidia Chip Probe Should Focus on Alice Huang, Not Jensen Huang Times Now",
+      "investment_takeaway": "投資觀察重點在出口管制、補貼與區域產能配置，可能影響長期供應鏈重組。"
+    },
+    {
+      "id": "33bb9ab15d818113134f",
+      "title": "Weekly news roundup: Memory giants strike multi-year deals; Intel 18A hits 70% yield - digitimes",
+      "title_zh": "國際觀察：Intel的晶片設計相關動態",
+      "source": "Intel Foundry / AI Chips - Google News",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPd25fcjlrOUZxU0g3QU8tU1lUZjBRNGpqQWV3ZF9OU3BLaWNzeXpKZkFucXhJeUdud3JlQmVLd0c2UUhoeXpvM0R1ZFk1eS1XeW1BTGRXMGI4YTNRazUzbU5Zamp3MG13OTl1Z1FWMzZucHUzNzd3T1lId0xkTUlZNE8zM2Zkd1lUT3VLZHd2eGZXLTFPSzNkZlU5czNiaDNSbjBrdW85MnY5b3RzcWZLTjBBX0dFNGZ2ODJvU2pB?oc=5",
+      "published": "Mon, 30 Nov 2026 02:20:40 GMT",
+      "region": "international",
+      "segments": [
+        "晶片設計",
+        "記憶體 / HBM"
+      ],
+      "companies": [
+        "Intel"
+      ],
+      "importance": 3,
+      "summary_zh": "Weekly news roundup: Memory giants strike multi-year deals; Intel 18A hits 70% yield digitimes",
+      "investment_takeaway": "投資觀察重點在 HBM 價格、良率、客戶認證與供應合約年限。"
+    }
+  ]
+}
